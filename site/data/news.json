@@ -1,123 +1,46 @@
 {
   "demo": false,
   "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-04T06:26:11+08:00",
+  "generatedAt": "2026-12-04T19:45:02+08:00",
   "headline": "昨日捕捉到 40 条经过分层验证的 AI 与互联网文化信号",
-  "summary": "优先查看：爱疯18；护士扎针手抖不用愁：韩国研发AI辅助采血机器人技术，静脉识别准确率超九成；2026 AI Agent开发学习路线：从小白到全栈，抓住红利！。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。",
-  "sourceCount": 19,
+  "summary": "优先查看：AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？；2026 AI Agent开发学习路线：从小白到全栈，抓住红利！；AI Agent Harness六层架构：让大模型从会聊天到能干活。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。",
+  "sourceCount": 14,
   "events": [
     {
-      "id": "2026-12-03-72-爱疯18",
-      "title": "爱疯18",
-      "canonicalSignal": "爱疯18",
-      "category": "中文热梗",
-      "priority": "S",
-      "status": "持续传播",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-11-26",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "‘爱疯18’把现实产品发布与《爱情公寓》旧台词、胡一菲擀面杖手机画面重新接在一起。",
-      "why": "旧影视记忆有现成台词、人物和画面，现实事件提供了再次传播的触发点。",
-      "keywords": [
-        "爱疯18",
-        "胡一菲",
-        "擀面杖手机",
-        "IPHONE 18 MEME"
-      ],
-      "sources": [
-        {
-          "name": "财联社",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LUklycmVqbExjOU85RzhMaFl6X2xiZ1JTNXZWZXhYSW9lbHZFODNzNzVuM1ZOWXl1bE12blZ2V1p5aktqVE1ZMw?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 09:54:39 GMT"
-        },
-        {
-          "name": "手机新浪网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LbFU4REI5Qk1aRkt2UDRXNnczMWMwelJQYUFRcUhTbF92T0RqWkQ5T19QMlFVRjh6VElOTTZQajByYVYzLWttcTFFaUVTLXhTdzFJT1gxX21VTWJfMWcyaUo2NDA4X1ZxRjZUdW1DaDIwek0?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Wed, 02 Dec 2026 17:52:11 GMT"
-        },
-        {
-          "name": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE1QQU5TclM4YU1fOEZiX2hvTW44Nks1T0U5YXlWNkZTb2ZKc0V2dkJlcV9mcE1nRDNXcFZRMF9EN3JqeTVlckxDNUhYSjhHT0oxRk80ZFNvUDB1MmJKbVZzQzNOcDBOREVFazJ1UVFyR2Z5UmtZRjRQU3FxRl82Y3UyNXN6NGtJbm1ud1dUdDNHd3ZEQzRWLVEzVFI2cnpkUXgxWllKWFp0c05uZkEzZTI3ei1MVmk5VmFB?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Wed, 02 Dec 2026 19:13:43 GMT"
-        },
-        {
-          "name": "新浪网",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9udXFMbllvRlJpMy1lNnlQZmduYUJ1VkNId3kwZFhiSkRKUk9SOVBhbWZQQVdNcTI5V09MSko1RGNkdDJGcUJzYnppWjFCN0RtX3R0VWc5MlBIc0xNeU55bXB0Yzd6d1hMekpOR3J0TVk?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 09:13:46 GMT"
-        },
-        {
-          "name": "驱动之家",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BdkpYajNhRW9qY25fZ2VzUURtS09Tem5hbFJuNlpZMy1KdHN3RFhtM2Q1cktBWTI2MzFCa3BXRXd1Y0VpMHVSWEwxQ2t6WnBzRHk0c0phalo?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 03:29:00 GMT"
-        },
-        {
-          "name": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbV9EN19Ia1lxMUpsUHJlVUVNLXhGOEZSWWJkVWRVZnBuVDFUd3FSaUZBZ3ZPQjVEci1mZUIyWXJBOVpOTEt1Vmd2VTl1X2wzakRwV3BGNUdSbnBDTm5LamU4NkEtVElTLUVYLUZyYTNoRWRXVEFoLXBrRE43dDZya0ZuSWtUSzUyNXE1Qw?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 09:20:26 GMT"
-        },
-        {
-          "name": "Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NSGhBTF9wY2V0ZG5SYXN2NlVoM3hJSlo3bHk0aXF4dU5TUmNBMmkyeFA2Tkk1bkdwam9rWEExaWY5aEg2b29fZnA1Wnc4MHJYazlRbjN5YkZPdlRYNklaZ3IybGJjckNabmhScWo2SWo?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Wed, 02 Dec 2026 16:12:59 GMT"
-        }
-      ],
-      "sourceCount": 7,
-      "independentSources": [
-        "Dosya Haber",
-        "Sohu",
-        "آي-فون إسلام",
-        "手机新浪网",
-        "新浪网",
-        "财联社",
-        "驱动之家"
-      ],
-      "verification": "7 个独立来源 · 高置信度",
-      "confidence": "高",
-      "risk": "影视版权、商标和人物形象风险",
-      "chainFit": "高"
-    },
-    {
-      "id": "2026-12-03-69-护士扎针手抖不用愁韩国研发ai辅助采血机器人技术静脉识别准确率超九成",
-      "title": "护士扎针手抖不用愁：韩国研发AI辅助采血机器人技术，静脉识别准确率超九成",
-      "canonicalSignal": "护士扎针手抖不用愁：韩国研发AI辅助采血机器人技术，静脉识别准确率超九成",
+      "id": "2026-12-03-39-aiagent开始进入企业核心业务mongodb的29增长透露了什么",
+      "title": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？",
+      "canonicalSignal": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
-      "summary": "护士扎针手抖不用愁：韩国研发AI辅助采血机器人技术，静脉识别准确率超九成 Sohu。",
+      "summary": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？ Sohu。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；已有多个独立来源交叉出现。",
       "keywords": [
-        "护士扎针手抖不用愁",
-        "韩国研发AI辅助采血机器人技术",
-        "静脉识别准确率超九成"
+        "AI Agent开始进入企业核心业务",
+        "MongoDB的29%增长透露了什么",
+        "AI AGENT"
       ],
       "sources": [
         {
           "name": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDJYcC1naDMzZjZ1VUhXMmRPby11RWQ2c3Z5RlhHS3RaSndxaE9uOHhaa2Rrc1YtTUxCbjdJVWpUT2pwdmNWR1dxZlJvM0IzeTFCS3BKbENhNHNNcUVJT3piZ1JyUnRtVkhDMkpTTWUwMThyYlFxMjBNTzZDdUhEMFNteXJOYzlv?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm1mUjlxd1BQTkJhRVp3cHl1ZTVxRjVZNzFnVXUtMWN1eTMwVlpOZnV5R3VQV3FXWWhEYkNzendCYVFSdzg2ekl3SzRWWWRuUDZaOGJBSzdRMFpIM1ZPbW43c3VRWWxoalMzOVRuc2JPblZxY3NOT0dYdkJ5ZGI2Ry1ZLVVyWnhrVXhfMg?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 03:33:09 GMT"
+          "publishedAt": "Thu, 03 Dec 2026 01:12:58 GMT"
         },
         {
-          "name": "www.itsdw.cn",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tZzA0RW1qUEtyTnNVSUdvNFhzNEFFZl9tUFVlZnAyUm4yOHdlS1hXZUZ6NkRiekp3SENrbUJfUHBrZlBVeGMxbFNwVG0?oc=5",
+          "name": "yeeyi",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04M0p4Qko1blNmbVdWSUZFaFBKa3dfLWdyQmtka1BDelFIQzlBUDFPTGRwX3ZqR3BWcWFpdlpkMGd5MXd5M05MRmZEbWhDbU5HaTJXZA?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 06:33:36 GMT"
+          "publishedAt": "Thu, 03 Dec 2026 02:49:21 GMT"
         }
       ],
       "sourceCount": 2,
       "independentSources": [
         "Sohu",
-        "www.itsdw.cn"
+        "yeeyi"
       ],
       "verification": "2 个独立来源 · 高置信度",
       "confidence": "高",
@@ -125,12 +48,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-15-2026aiagent开发学习路线从小白到全栈抓住红利",
+      "id": "2026-12-03-11-2026aiagent开发学习路线从小白到全栈抓住红利",
       "title": "2026 AI Agent开发学习路线：从小白到全栈，抓住红利！",
       "canonicalSignal": "2026 AI Agent开发学习路线：从小白到全栈，抓住红利！",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -165,7 +88,7 @@
       "canonicalSignal": "AI Agent Harness六层架构：让大模型从会聊天到能干活",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -199,7 +122,7 @@
       "canonicalSignal": "AI Agent 如何落地软件团队：任务规划、工具调用与代码评审实战",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -228,12 +151,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-22-aiagent对账机制从执行留痕到一致性校验的工程实践",
+      "id": "2026-12-03-21-aiagent对账机制从执行留痕到一致性校验的工程实践",
       "title": "AI Agent 对账机制：从执行留痕到一致性校验的工程实践",
       "canonicalSignal": "AI Agent 对账机制：从执行留痕到一致性校验的工程实践",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -262,12 +185,79 @@
       "chainFit": "待核验"
     },
     {
+      "id": "2026-12-03-22-aiagent开源技能库分层拆解与工程实践",
+      "title": "AI Agent 开源技能库分层拆解与工程实践",
+      "canonicalSignal": "AI Agent 开源技能库分层拆解与工程实践",
+      "category": "创新突破",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "AI Agent 开源技能库分层拆解与工程实践 CSDN。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "AI Agent 开源技能库分层拆解与工程实践",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15di1ycjI4M29XQm1icnpVVUFHaUJ6VFBZRmk4S0hkNHFhRGpIQkxyOC1TVVNDV3BhdVprLWtySlEzaVBhUWhTSVVlcV9pMW5GUGZLZnRfTEFzbk92RjZR?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 02:49:56 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-03-32-aiagent接入aws工具清单权限收口与危险操作护栏",
+      "title": "AI Agent 接入 AWS：工具清单、权限收口与危险操作护栏",
+      "canonicalSignal": "AI Agent 接入 AWS：工具清单、权限收口与危险操作护栏",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "AI Agent 接入 AWS：工具清单、权限收口与危险操作护栏 CSDN。",
+      "why": "该条目具备明确动作，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "AI Agent 接入 AWS",
+        "工具清单、权限收口与危险操作护栏",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16V2JEdkY1ZEpiVEI2MklXRkN4OXdjZF9UbDh6UkJ1WU5UeGN3d0RpcnBrNFh5eDNTeFN1TmVEQ21GV04wY1dqWm5rLU55b1U5RXZOaXkzVjktNkhtR2hr?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 04:54:53 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "中"
+    },
+    {
       "id": "2026-12-03-29-aiagent操作云资源的约束层权限执行与审计实践",
       "title": "AI Agent 操作云资源的约束层：权限、执行与审计实践",
       "canonicalSignal": "AI Agent 操作云资源的约束层：权限、执行与审计实践",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -296,12 +286,12 @@
       "chainFit": "中"
     },
     {
-      "id": "2026-12-03-36-aiagent重塑软件工程多模型协同与可验证代码库积墨ai",
+      "id": "2026-12-03-38-aiagent重塑软件工程多模型协同与可验证代码库积墨ai",
       "title": "AI Agent 重塑软件工程：多模型协同与可验证代码库 - 积墨AI",
       "canonicalSignal": "AI Agent 重塑软件工程：多模型协同与可验证代码库 - 积墨AI",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -330,12 +320,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-21-aiagent云平台工具包安全成本与可观测性设计",
+      "id": "2026-12-03-23-aiagent云平台工具包安全成本与可观测性设计",
       "title": "AI Agent云平台工具包：安全、成本与可观测性设计",
       "canonicalSignal": "AI Agent云平台工具包：安全、成本与可观测性设计",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -364,12 +354,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-26-aiagent工具包上线实践工具契约权限收口与可观测性",
+      "id": "2026-12-03-30-aiagent工具包上线实践工具契约权限收口与可观测性",
       "title": "AI Agent工具包上线实践：工具契约、权限收口与可观测性",
       "canonicalSignal": "AI Agent工具包上线实践：工具契约、权限收口与可观测性",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -398,46 +388,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-35-aiagent开始进入企业核心业务mongodb的29增长透露了什么",
-      "title": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？",
-      "canonicalSignal": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-12-03",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "AI Agent开始进入企业核心业务，MongoDB的29%增长透露了什么？ Sohu。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "AI Agent开始进入企业核心业务",
-        "MongoDB的29%增长透露了什么",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "Sohu",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMm1mUjlxd1BQTkJhRVp3cHl1ZTVxRjVZNzFnVXUtMWN1eTMwVlpOZnV5R3VQV3FXWWhEYkNzendCYVFSdzg2ekl3SzRWWWRuUDZaOGJBSzdRMFpIM1ZPbW43c3VRWWxoalMzOVRuc2JPblZxY3NOT0dYdkJ5ZGI2Ry1ZLVVyWnhrVXhfMg?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 01:12:58 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "Sohu"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-03-17-aiagent成本控制n8n闸门langchain账本与托管额度",
+      "id": "2026-12-03-16-aiagent成本控制n8n闸门langchain账本与托管额度",
       "title": "AI Agent成本控制：n8n闸门、LangChain账本与托管额度",
       "canonicalSignal": "AI Agent成本控制：n8n闸门、LangChain账本与托管额度",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -471,7 +427,7 @@
       "canonicalSignal": "AI Agent技能库别堆收藏夹：九层技术栈搭出可交付智能体",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -500,12 +456,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-32-aiagent提示词工程构建可维护指令系统与评测闭环",
+      "id": "2026-12-03-33-aiagent提示词工程构建可维护指令系统与评测闭环",
       "title": "AI Agent提示词工程：构建可维护指令系统与评测闭环",
       "canonicalSignal": "AI Agent提示词工程：构建可维护指令系统与评测闭环",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -534,12 +490,46 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-33-aiagent调度平台从单兵作战到可替换执行器编排",
+      "id": "2026-12-03-12-aiagent评测全攻略从任务完成率到成本效率的六维体系",
+      "title": "AI Agent评测全攻略：从任务完成率到成本效率的六维体系",
+      "canonicalSignal": "AI Agent评测全攻略：从任务完成率到成本效率的六维体系",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "AI Agent评测全攻略：从任务完成率到成本效率的六维体系 CSDN。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "AI Agent评测全攻略",
+        "从任务完成率到成本效率的六维体系",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QRmN1WFVxWEROSUd2Q3Mtd0FwSmJyaUlpV0VMWDZaakpSTm5TR0o1Mk5zNXV4ellDeWtETW03enRXMnBGNTFad0Y3WnpONGNFWlV1a2VPN0hLWWlBQU9v?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 07:45:23 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-03-35-aiagent调度平台从单兵作战到可替换执行器编排",
       "title": "AI Agent调度平台：从单兵作战到可替换执行器编排",
       "canonicalSignal": "AI Agent调度平台：从单兵作战到可替换执行器编排",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -568,12 +558,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-34-aiagent调用aws云服务的安全可控实践",
+      "id": "2026-12-03-36-aiagent调用aws云服务的安全可控实践",
       "title": "AI Agent调用AWS云服务的安全可控实践",
       "canonicalSignal": "AI Agent调用AWS云服务的安全可控实践",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -606,7 +596,7 @@
       "canonicalSignal": "AI Agent驱动CMDB治理闭环的工程化实践",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -634,12 +624,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-39-aimathematicalbreakthroughtriggerscryptocr",
+      "id": "2026-12-03-42-aimathematicalbreakthroughtriggerscryptocr",
       "title": "AI Mathematical Breakthrough Triggers Crypto Crisis: Ethereum Restructuring and Bitcoin's Dilemma",
       "canonicalSignal": "AI Mathematical Breakthrough Triggers Crypto Crisis: Ethereum Restructuring and Bitcoin's Dilemma",
       "category": "创新突破",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -671,7 +661,7 @@
       "canonicalSignal": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -699,12 +689,44 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-61-aicon北京2026开幕在即当ai开始承担工作13大专题58场演讲回答agent落",
+      "id": "2026-12-03-47-ai霸权主义与奥本海默情结",
+      "title": "AI 霸权主义与奥本海默情结",
+      "canonicalSignal": "AI 霸权主义与奥本海默情结",
+      "category": "创新突破",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "AI 霸权主义与奥本海默情结 Odaily星球日报。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "AI 霸权主义与奥本海默情结"
+      ],
+      "sources": [
+        {
+          "name": "Odaily星球日报",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuQWN1RDZwcjd3bXF5WVYzWEhVN1lIR0VSVzY3UUtmSkFqLWRwZHQxUnl3VzlOWldCV09lanlMb0xNYW5qVU9DNmQxNjdpclFGMjVpWg?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 11:55:13 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "Odaily星球日报"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-03-62-aicon北京2026开幕在即当ai开始承担工作13大专题58场演讲回答agent落",
       "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答Agent 落地生产的真问题",
       "canonicalSignal": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答Agent 落地生产的真问题",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -738,7 +760,7 @@
       "canonicalSignal": "Amid reorganization, Automattic buys an AI design tool for WordPress",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -770,7 +792,7 @@
       "canonicalSignal": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -797,44 +819,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-45-bitcoinplungestotwoyearlowonaicryptography",
-      "title": "Bitcoin Plunges to Two-Year Low on AI Cryptography Fears -- WSJ",
-      "canonicalSignal": "Bitcoin Plunges to Two-Year Low on AI Cryptography Fears -- WSJ",
-      "category": "创新突破",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-12-03",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "Bitcoin Plunges to Two-Year Low on AI Cryptography Fears -- WSJ 富途牛牛。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "Bitcoin Plunges to Two-Year Low"
-      ],
-      "sources": [
-        {
-          "name": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbjY3NUhWUW9BZlF4MEFnd1loZkdCVTJTWEZUb0dSTVM5dm92bmNTcTV0VWtlV3BPUjE4ZFp5VFpjNHhZd2ljV255ZkJZZlJVN1VrSEozQW5YUEN6QTEtaTRneFZQcFZfLXFNaTdSUUlFNy05cXRhZ1IxMy1yWE95enNjMkVNTEpQOU9UNmZCTE0yOFhLQVJTa1NLT0E?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 10:42:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "富途牛牛"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
       "id": "2026-12-03-6-bitcoinpricesplungeafterwarningsofaicrypto",
       "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
       "canonicalSignal": "Bitcoin prices plunge after warnings of AI cryptography risks",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -861,12 +851,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-10-buildingfortwocomplementarymodesofaiwork",
+      "id": "2026-12-03-8-buildingfortwocomplementarymodesofaiwork",
       "title": "Building for two complementary modes of AI work",
       "canonicalSignal": "Building for two complementary modes of AI work",
       "category": "创新突破",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -893,12 +883,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-23-cliaiagent搭建可审计的办公自动化执行层",
+      "id": "2026-12-03-25-cliaiagent搭建可审计的办公自动化执行层",
       "title": "CLI + AI Agent：搭建可审计的办公自动化执行层",
       "canonicalSignal": "CLI + AI Agent：搭建可审计的办公自动化执行层",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -927,12 +917,46 @@
       "chainFit": "待核验"
     },
     {
+      "id": "2026-12-03-19-cmdb接入aiagent语义层编排层与执行护栏",
+      "title": "CMDB 接入 AI Agent：语义层、编排层与执行护栏",
+      "canonicalSignal": "CMDB 接入 AI Agent：语义层、编排层与执行护栏",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "CMDB 接入 AI Agent：语义层、编排层与执行护栏 CSDN。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "CMDB 接入 AI Agent",
+        "语义层、编排层与执行护栏",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12Qkg0WnJKX1ZBdTFfVHNTS0dFQWQ2Y2tpbDVxTzhHQWJTQXlwWFIxbnpPVDBSLUVqYlJ0djdsWjk2VVJjZDgyYlZTc1p4dUd5NXhWNEcwbkZoUDVLNHFF?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 07:25:23 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
       "id": "2026-12-03-0-dewsnewwebbrowserisanarcalternativewithaia",
       "title": "Dew’s new web browser is an Arc alternative with AI agents",
       "canonicalSignal": "Dew’s new web browser is an Arc alternative with AI agents",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -960,67 +984,37 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-8-googlesaysitsnewgemini4voicemodelisfastera",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "canonicalSignal": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "category": "AI 科技",
+      "id": "2026-12-03-56-ffeairoboticsffr完成首个k12公立学区交付",
+      "title": "FF EAI Robotics (FFR) 完成首个K-12公立学区交付",
+      "canonicalSignal": "FF EAI Robotics (FFR) 完成首个K-12公立学区交付",
+      "category": "创新突破",
       "priority": "B",
       "status": "新热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, whi。",
+      "summary": "FF EAI Robotics (FFR) 完成首个K-12公立学区交付 富途牛牛。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "Google says its new Gemini 4 voi"
+        "FF EAI Robotics",
+        "FFR",
+        "完成首个K-12公立学区交付"
       ],
       "sources": [
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "tier": "主流科技媒体",
-          "publishedAt": "2026-12-02T14:01:43-05:00"
+          "name": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzRzUFUzU1FJX0dCUXY1M3ZYV1dybXhqY1M1UGNuV0RwbEdKWDlHanhYeDBvZlR6ZUhlbEpodGt1WkhHUVIxRDlDWXVYYU4xTUMyZDVWdzIyTlltbm1UMm9JaGdxZlN1SkxHbWo3MWoweGNBUEJ4dXZGTmtWUmFtd09IZkJrRVRfSGM0eFptNW84QkxEb0xZYmhR?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 13:30:00 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "The Verge AI"
+        "富途牛牛"
       ],
-      "verification": "1 个独立来源 · 中置信度",
-      "confidence": "中",
-      "risk": "自动聚合，仍需核对原始来源与语境",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-03-9-instagrambansunlabeledrealisticaicontentfr",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "canonicalSignal": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-12-03",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic image。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "Instagram bans ‘unlabeled realis"
-      ],
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-          "tier": "主流科技媒体",
-          "publishedAt": "2026-12-02T11:00:00-05:00"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "The Verge AI"
-      ],
-      "verification": "1 个独立来源 · 中置信度",
-      "confidence": "中",
-      "risk": "自动聚合，仍需核对原始来源与语境",
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
       "chainFit": "待核验"
     },
     {
@@ -1029,7 +1023,7 @@
       "canonicalSignal": "Instagram cracks down on undisclosed realistic AI-generated content",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1056,12 +1050,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-37-jensenhuang亮相nvidiagtc华盛顿aiagent安全需坚持最小权限与",
+      "id": "2026-12-03-40-jensenhuang亮相nvidiagtc华盛顿aiagent安全需坚持最小权限与",
       "title": "Jensen Huang亮相NVIDIA GTC华盛顿：AI Agent安全需坚持最小权限与持续监控",
       "canonicalSignal": "Jensen Huang亮相NVIDIA GTC华盛顿：AI Agent安全需坚持最小权限与持续监控",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1090,12 +1084,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-16-langchainaiagent开发实战从原理到生产级落地",
+      "id": "2026-12-03-15-langchainaiagent开发实战从原理到生产级落地",
       "title": "LangChain AI Agent开发实战：从原理到生产级落地",
       "canonicalSignal": "LangChain AI Agent开发实战：从原理到生产级落地",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1124,78 +1118,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-71-metamuse",
-      "title": "Meta Muse",
-      "canonicalSignal": "Meta Muse",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "持续传播",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-11-30",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "Meta Muse 被描述为可以在桌面环境中执行操作的 AI 助手，叙事重点从‘会聊天’转向‘AI 有手了’。",
-      "why": "‘AI 有手了’是短而直观的产品叙事；桌面操作、文件和应用控制也给二创留下了明确动作。",
-      "keywords": [
-        "META MUSE",
-        "DESKTOP AGENT",
-        "COMPUTER USE"
-      ],
-      "sources": [
-        {
-          "name": "财联社",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GMHozNTZ2cmVWNHdBdjRBMTBydlV3TVF1VVBGSkxqZjJIc1ZOb3NFSTVUZ2d1aVVVYUlNN0liX2NWQTVHd3B1Tg?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 04:23:53 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "财联社"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "产品名、品牌和功能真伪需核验",
-      "chainFit": "高"
-    },
-    {
-      "id": "2026-12-03-52-morganstanleyseeshumanoiddeploymentsrising",
-      "title": "Morgan Stanley Sees Humanoid Deployments Rising “5 to 10x” in 2027. Tesla’s Fremont Optimus Line Is the Test",
-      "canonicalSignal": "Morgan Stanley Sees Humanoid Deployments Rising “5 to 10x” in 2027. Tesla’s Fremont Optimus Line Is the Test",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-03",
-      "firstSeenAt": "2026-12-03",
-      "recentPropagationAt": "2026-12-03",
-      "summary": "Morgan Stanley Sees Humanoid Deployments Rising “5 to 10x” in 2027. Tesla’s Fremont Optimus Line Is the Test TIKR.com。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "Morgan Stanley Sees Humanoid Dep"
-      ],
-      "sources": [
-        {
-          "name": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNckZiYmZVaHpUbURCTXRfenZNRUxpVGRQX3AxWkhROTl4ejI2OUQ0UERjYTFNV09ZQXgyaHY3OEZ5Wkp2TXNwVHlzOFEweDJJWmg2VXRzcEZMSlc5anV2dDhCay1NM0NGaVlXY1E1X0N3WC1pZFBSNUFhM0hDQjNrUkZUUEF4RWI0SDNGWGc4aEU4WERobnF3QUc4LUNOOHNfcVBNWGFsMERzTzUzM1ZXSERwbEpiYlZJWFI1OWhVSWxKeE92OEY5Sk1mUGhRWUVpSjRNNXVlc0hGVUpzMDlF?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 14:54:38 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "TIKR.com"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
       "id": "2026-12-03-3-perplexitycaughtanautonomousaihackertrying",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "canonicalSignal": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1222,12 +1150,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-11-pillsburyisrethinkingaccesstoitscollective",
+      "id": "2026-12-03-9-pillsburyisrethinkingaccesstoitscollective",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "canonicalSignal": "Pillsbury is rethinking access to its collective legal knowledge",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1259,7 +1187,7 @@
       "canonicalSignal": "The head of Zocdoc is preparing for a world without websites",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1287,12 +1215,12 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-03-25-agenttoolkitforaws面向aiagent的aws操作协议栈",
+      "id": "2026-12-03-26-agenttoolkitforaws面向aiagent的aws操作协议栈",
       "title": "agent-toolkit-for-aws：面向AI Agent的AWS操作协议栈",
       "canonicalSignal": "agent-toolkit-for-aws：面向AI Agent的AWS操作协议栈",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1321,12 +1249,12 @@
       "chainFit": "中"
     },
     {
-      "id": "2026-12-03-31-reinvent2026世界开发者说ep02从ai助手到agent上岗全球开发者玩到",
+      "id": "2026-12-03-37-reinvent2026世界开发者说ep02从ai助手到agent上岗全球开发者玩到",
       "title": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
       "canonicalSignal": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
       "category": "AI 科技",
       "priority": "B",
-      "status": "新热",
+      "status": "再热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
@@ -1357,33 +1285,64 @@
       "chainFit": "中"
     },
     {
-      "id": "2026-12-03-70-别把ai当人微软苏莱曼称聊天机器人没有意识只是在预测下一个词产业链",
-      "title": "“别把AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词- 产业链",
-      "canonicalSignal": "“别把AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词- 产业链",
+      "id": "2026-12-03-49-核心部件国产化取得重大突破韩国机床行业第一的迪恩机床获政府表彰",
+      "title": "“核心部件国产化取得重大突破”……韩国机床行业第一的迪恩机床获政府表彰",
+      "canonicalSignal": "“核心部件国产化取得重大突破”……韩国机床行业第一的迪恩机床获政府表彰",
+      "category": "创新突破",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-03",
+      "firstSeenAt": "2026-12-03",
+      "recentPropagationAt": "2026-12-03",
+      "summary": "“核心部件国产化取得重大突破”……韩国机床行业第一的迪恩机床获政府表彰 매일경제。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "“核心部件国产化取得重大突破”……韩国机床行业第一的迪恩机床获政"
+      ],
+      "sources": [
+        {
+          "name": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1Vkd4YVRkLXZIOWltemotOTZacElVTFBidHBrc2RZN0RiWXQ0TWdtOXJlS2EzMkZsWEtyQ0lXR3oyR2g3WXFfVFBPTG9UblhKdVVj?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Thu, 03 Dec 2026 01:00:31 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "매일경제"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-03-64-不用公网ip不开端口rockdesk做给ai用的远控",
+      "title": "不用公网 IP、不开端口：RockDesk 做给 AI 用的远控",
+      "canonicalSignal": "不用公网 IP、不开端口：RockDesk 做给 AI 用的远控",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
       "occurredAt": "2026-12-03",
       "firstSeenAt": "2026-12-03",
       "recentPropagationAt": "2026-12-03",
-      "summary": "“别把AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词- 产业链 光通信Pro。",
+      "summary": "不用公网 IP、不开端口：RockDesk 做给 AI 用的远控 36氪。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "“别把AI 当人”",
-        "微软苏莱曼称聊天机器人没有意识",
-        "只是在预测下一个词- 产业链"
+        "不用公网 IP、不开端口",
+        "RockDesk 做给 AI 用的远控"
       ],
       "sources": [
         {
-          "name": "光通信Pro",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QeTdfWWlpSWlIbi0wNjFydFp0MHFQY1FzY3VIeC1JWmdTY3h3cGpFRnV4MldIVEJnY2ljbVZiZmVUUU9QbVVCV1B4STY3Qm1CSE5jQjY1WQ?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Thu, 03 Dec 2026 04:51:44 GMT"
+          "name": "36氪",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53elI5TlY4TkxhN0pzRk9tNjctOWdQTXF2RmF2ZHRxM3p2b1ZhNXMzSUpoVGpENmpYVEFvZTY2TS1uaXFPWTRreS1EZ0NyUndR?oc=5",
+          "tier": "中文社区媒体",
+          "publishedAt": "Thu, 03 Dec 2026 10:24:43 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "光通信Pro"
+        "36氪"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
