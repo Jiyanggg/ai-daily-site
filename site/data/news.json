@@ -1,21 +1,21 @@
 {
   "demo": false,
-  "reportDate": "2026-12-06",
-  "generatedAt": "2026-12-07T12:47:39+08:00",
-  "headline": "昨日捕捉到 29 条经过分层验证的 AI 与互联网文化信号",
-  "summary": "优先查看：爱疯18；#画地为牢#成今年最热梗 好六夜现场被贴脸开大；AI Agent与银行合规的博弈：产品经理如何重新划定边界。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。",
-  "sourceCount": 23,
+  "reportDate": "2026-12-07",
+  "generatedAt": "2026-12-08T16:45:01+08:00",
+  "headline": "昨日捕捉到 40 条经过分层验证的 AI 与互联网文化信号",
+  "summary": "优先查看：爱疯18；Meta Muse；128G统一内存跑本地AI Agent：资源边界、推理调优与工具调用。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。",
+  "sourceCount": 27,
   "events": [
     {
-      "id": "2026-12-06-28-爱疯18",
+      "id": "2026-12-07-47-爱疯18",
       "title": "爱疯18",
       "canonicalSignal": "爱疯18",
       "category": "中文热梗",
       "priority": "S",
       "status": "持续传播",
-      "occurredAt": "2026-12-06",
+      "occurredAt": "2026-12-07",
       "firstSeenAt": "2026-12-04",
-      "recentPropagationAt": "2026-12-06",
+      "recentPropagationAt": "2026-12-07",
       "summary": "‘爱疯18’把现实产品发布与《爱情公寓》旧台词、胡一菲擀面杖手机画面重新接在一起。",
       "why": "旧影视记忆有现成台词、人物和画面，现实事件提供了再次传播的触发点。",
       "keywords": [
@@ -26,111 +26,148 @@
       ],
       "sources": [
         {
-          "name": "新浪网",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05UkxGWHZnb1lCNWJpbjNfMmFuTUZlUW5yNFJ0MEdyNTZOR3hvNjA3bThLTjdMNjJiZUZ6czd4ZUQ1Um9aVE5tWFRlMUxtS2dKSGlTOVNvQ1lDY0d2NG5RTVRMOA?oc=5",
+          "name": "新浪财经",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdEtEX0Y0Y3pvWmJRNkswUUFQMGc1NU50Z0s4WmJIZXNKSEVybmpPUE81UG9Edm0yRXBRcU1aaWNIMTB0Z0dpT004cGcyQkJ5X0c2UFZ3T3g4bDdGX2ZFZnl0cFVmSWFEcjZGZWZGbTlldjNwdHd4YjVlSXFPZ0xpR3dTSzhIUQ?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 12:42:00 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 22:45:58 GMT"
         },
         {
           "name": "驱动之家",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YQ3FSMHVnWHFiTmdpMEV3OS04d2RLWXFaU3BrazFCVV90ZHdodWZ2UnFianByOExmSnpSV1ZnU2U2bXR1V0VPekVuMThVWWhjc1lxQWU0bDE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41dEx4OUhsVVZfdmxxU1VWMGk3dlNsd0tDUTJpWjhqREVMcXh6TFhuY2dWUVJPTFVEaVJEbFRHWktJWTF2Q1hfS1pPQWtwQWhqejVMYU1EU04?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 00:14:00 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 15:53:00 GMT"
+        },
+        {
+          "name": "微博",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRjJ5YW5Dc0wzRnYzQTBTZVBiODgyYzRPRnl3T0VsNU9jdzZ4MzZGUUp0ZmhTOURlV1VMOTRqSnMxRU14R0U4czM1bndjN21raHZ1WkJEZ0VvWU45aEVvYUpvOEZHUHJTcEE3Rm5LdGpJOWZ6MHFrSlEyUWNUdFRNa2JfYkxGSk0?oc=5",
+          "tier": "中文社区媒体",
+          "publishedAt": "Sun, 06 Dec 2026 21:27:11 GMT"
+        },
+        {
+          "name": "m.dealmoon.ca",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTFzLWJPTXdYYnJOdS1Fa1VjaFBYZXJVSlFyOVlnbFliRUJjYTZYWjZvYk1sS3o5WFNKS09tUzBoWXNzTVcwRjlNS21KclZEdmltck5xQklSZF81MnVrcUNDSkRjVlVPbV9XOUhyZkdrMERZZzRBbFAyV0VvLTBFWnNsSE9YZmltX1hJLVFkalhOdFpuRGp3cjFtazE?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 03:09:14 GMT"
         },
         {
           "name": "آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdzVFbjRwbkdfS1VQem00eGs4NFVuYjdRYWlkV3hKS3RlZ1FKRmJ6LTVWa25vcUxHNEhzUGVmRldpSm1iUEVjZ3FNMTM3emU3b3I0X0tKOWtNNWJNT2FnbUluR0hjWVBoeTRZcWlVdGhmdzJvdy1QWm9iOXNjV3huV19LTU44OXljMGZDck54RE5qb1BMbXNIeXpNbUFFTmNNcmVFVE5xeFlfdDlCT3B4ZmV1QUhMX1JJYzFjX0psWWt5VVZUdVpVRkZjWkMyVkdjMC1KMmE1OUxBZXpoVFlQcFRQay1tWDhqWFE4dA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE1QQU5TclM4YU1fOEZiX2hvTW44Nks1T0U5YXlWNkZTb2ZKc0V2dkJlcV9mcE1nRDNXcFZRMF9EN3JqeTVlckxDNUhYSjhHT0oxRk80ZFNvUDB1MmJKbVZzQzNOcDBOREVFazJ1UVFyR2Z5UmtZRjRQU3FxRl82Y3UyNXN6NGtJbm1ud1dUdDNHd3ZEQzRWLVEzVFI2cnpkUXgxWllKWFp0c05uZkEzZTI3ei1MVmk5VmFB?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 14:22:06 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 05:13:47 GMT"
+        },
+        {
+          "name": "新浪网",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQaF9DZk52NEpjRVAtVDZwR09lWVBDX05UeUFDN1RjdmV0RzdUcTlFbU1OR0VZRGI3X3A0N3BGMnpvNUxTOV94VjFfOWtXdVgzaGZtYkV4cDJPTUxfUHBPaTBVS3NyLTk2RkhOY3hjZXhpek0?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 02:57:48 GMT"
+        },
+        {
+          "name": "36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pWUh0ZE82QWNWTFVEQ3J4RElvZ29DRkV4WTdnOEdNUy1DQzc5X1Vzd1hFdWlRajRoZllYQlZDRWFXem9iRE5YZ0tpRENMVjd6Ulpv?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 10:07:00 GMT"
         },
         {
           "name": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSk0tcG9abGZVMXZEb2lUc2pvb21wZlRqcVR3Ml90dUNucEc4ZHA1R3daNzFIX0dPcDFlX0tmM3hrTnQwdkFEejNaWlN6cDk2VVROd0JPejVhQ0Q4eVktMVJFWHI4dkpKZlJPSWo5YlJVbFFqQV9wYkxOQ0Q0QkMzc0xJUV9feTJUYy0waVItcnQzQmtGN2tRMGNLQl9oSHZuWXctM244NTF2VHF5YktjRVFlMUMyb2pZV1ZnOWl3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHFoYkpueEE1WGljNnNrTlBuZnNyX2NiTklzb245bDMxaV85anU2WkF2Mk5zdl84WThVOFQ5TWVBTXU2cG1iazI0UVlJRU5PdVVCel9lenhGT2oxRms0WVppTXNNMmRHNU4zSXhrUjNxeGNNTlhrQ2lDTWx0ZnpUamVwOE96aXZTTFZHMW5QUnBEaHJxbVY5SWVSUQ?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 08:45:38 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 02:28:53 GMT"
         },
         {
-          "name": "DoNews",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SldkYXJBMUw2cHk5OXBzaXNsN0xqY2w2YmRiOWFTR01PLUdEVk1GczFaUGlSVzlJcXg2cERZUHctb2tPT182S3J0aXd4eWVJaU9HalV3a1Nmb3V2aGc?oc=5",
+          "name": "VOI.ID",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwUmtNUTI5RkFRbDYxTEhvdGF6Z1MyaG5GYlhlUEhLMFJOZC12QUxCbVc0cUdMSkVyTGMwb0VJeDRRcFlwbTdiRTVVRy00Tk0?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 15:48:03 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 22:24:37 GMT"
         },
         {
-          "name": "Notebookcheck CN",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwOWpwWktxN0kwVDBPYkhlVy1xSHBOYlRmN3pDQlRmcUJ4bmZmQldTR3M3NURObzNhRWptYkVjRE5lb01nTVpDRlJLWFBHYUl1WUtTUm5YUjdEdF9MbUZnUDI0RU55ZGIx?oc=5",
+          "name": "Jablíčkář.cz",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXQ4TlZ2TVZoS0tLa0Y4NmlkRHNEd3dXVW5abTd6SUx0a3lpUWxfRV96Mm4wTXBtZENZQmN5ZVY0WFVJZUgya2szc01oTDJBeUFDeXVGWmVVZHJYekdkRjlQSHNGOC1lTXFUSzJyTWhuckFhMnVmb2pyaWYxSC1FZHpGc3IzQkI3NFpHVTBuSV9LckpFd0ZZLVZFeGlTYzY3bjNQUEt2Zw?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 03:26:00 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 11:44:35 GMT"
         }
       ],
-      "sourceCount": 6,
+      "sourceCount": 10,
       "independentSources": [
-        "DoNews",
-        "Notebookcheck CN",
+        "36Kr",
+        "Jablíčkář.cz",
+        "VOI.ID",
         "Vietnam.vn",
+        "m.dealmoon.ca",
         "آي-فون إسلام",
+        "微博",
         "新浪网",
+        "新浪财经",
         "驱动之家"
       ],
-      "verification": "6 个独立来源 · 高置信度",
+      "verification": "10 个独立来源 · 高置信度",
       "confidence": "高",
       "risk": "影视版权、商标和人物形象风险",
       "chainFit": "高"
     },
     {
-      "id": "2026-12-06-22-画地为牢成今年最热梗好六夜现场被贴脸开大",
-      "title": "#画地为牢#成今年最热梗 好六夜现场被贴脸开大",
-      "canonicalSignal": "#画地为牢#成今年最热梗 好六夜现场被贴脸开大",
-      "category": "中文热梗",
-      "priority": "B",
+      "id": "2026-12-07-46-metamuse",
+      "title": "Meta Muse",
+      "canonicalSignal": "Meta Muse",
+      "category": "AI 科技",
+      "priority": "A",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "#画地为牢#成今年最热梗 好六夜现场被贴脸开大 微博。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Meta Muse 被描述为可以在桌面环境中执行操作的 AI 助手，叙事重点从‘会聊天’转向‘AI 有手了’。",
+      "why": "‘AI 有手了’是短而直观的产品叙事；桌面操作、文件和应用控制也给二创留下了明确动作。",
       "keywords": [
-        "#画地为牢#成今年最热梗 好六夜现场被贴脸开大"
+        "META MUSE",
+        "DESKTOP AGENT",
+        "COMPUTER USE"
       ],
       "sources": [
         {
-          "name": "微博",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsQ2kxUzJXY0drOWoyaWJ4bGxmM0FxVVVJLWlaNmY0WVdCM09qQnJMdEZvRTRyMnpUUFVwUWVVLV9qVTdVa1pJZ2NpejJLR19QdlZYQ05GNVhzLV9qNjFkUEFJTlVzeGUyaVN3VG9FSQ?oc=5",
-          "tier": "中文社区媒体",
-          "publishedAt": "Sat, 05 Dec 2026 17:47:52 GMT"
+          "name": "亿邦动力",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sbHotVzNhX1NqN016Wmx4NGV3eU1JY2lUZ05IZGpHeHFYWDRKRGt6UXZkTEktZW1rcWRpSzhNQmZUM3VXOTdzdGZnY2ZZVll5LWZ6YUx3?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 05:11:15 GMT"
+        },
+        {
+          "name": "Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlZvSjZyX0o2cVNHVkJsMG5tWkJ4QmNvR1JoZk93UHZFQ1RVWG5NVVh1WDF5TVZLRzRyMUhlMVNoRVhubUNjblRsVUdINW5KSzBoMnlZenFkeHg1YnhZcnpuTzdBeHd6WFlnbXgxclJ0TXZud2g4dmJpOHRmdWZNcXRESGl2TzVVVlFPMm9mWFpMUQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 12:44:25 GMT"
         }
       ],
-      "sourceCount": 1,
+      "sourceCount": 2,
       "independentSources": [
-        "微博"
+        "Meteora Web",
+        "亿邦动力"
       ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
+      "verification": "2 个独立来源 · 高置信度",
+      "confidence": "高",
+      "risk": "产品名、品牌和功能真伪需核验",
+      "chainFit": "高"
     },
     {
-      "id": "2026-12-06-4-aiagent与银行合规的博弈产品经理如何重新划定边界",
-      "title": "AI Agent与银行合规的博弈：产品经理如何重新划定边界",
-      "canonicalSignal": "AI Agent与银行合规的博弈：产品经理如何重新划定边界",
+      "id": "2026-12-07-15-128g统一内存跑本地aiagent资源边界推理调优与工具调用",
+      "title": "128G统一内存跑本地AI Agent：资源边界、推理调优与工具调用",
+      "canonicalSignal": "128G统一内存跑本地AI Agent：资源边界、推理调优与工具调用",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "AI Agent与银行合规的博弈：产品经理如何重新划定边界 CSDN。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "128G统一内存跑本地AI Agent：资源边界、推理调优与工具调用 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "AI Agent与银行合规的博弈",
-        "产品经理如何重新划定边界",
+        "128G统一内存跑本地AI Agent",
+        "资源边界、推理调优与工具调用",
         "AI AGENT"
       ],
       "sources": [
         {
           "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRnBfVlluV0Q2ZEh2bThha1ZoTTEtM19SNXc1MVBPaC1adTgtanJKTmRRZ2x2ZFRNb3lMTmMtcnFwbHFueGNEU09ZOUg5NUlCc1pnMnJvcGpTbENSa2xV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zSkNVdVBXY1lRbldhNDg5Z1FLdDU2WWw5X3FXaF9remdQdWQzcUZmRFg4WVBQTE1XamJjVXNaNlNsUUhLRmxaN25WVGg1cUZURERqcWVIQnJEVFBNQW5R?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 11:57:40 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 22:53:43 GMT"
         }
       ],
       "sourceCount": 1,
@@ -143,28 +180,28 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-6-aiagent代码规范落地指南从规则文件到工具链约束的实战方法论",
-      "title": "AI Agent代码规范落地指南：从规则文件到工具链约束的实战方法论",
-      "canonicalSignal": "AI Agent代码规范落地指南：从规则文件到工具链约束的实战方法论",
+      "id": "2026-12-07-16-aiagent进企业微信代办责任边界与分级落地框架",
+      "title": "AI Agent 进企业微信：代办责任边界与分级落地框架",
+      "canonicalSignal": "AI Agent 进企业微信：代办责任边界与分级落地框架",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "AI Agent代码规范落地指南：从规则文件到工具链约束的实战方法论 CSDN。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent 进企业微信：代办责任边界与分级落地框架 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "AI Agent代码规范落地指南",
-        "从规则文件到工具链约束的实战方法论",
+        "AI Agent 进企业微信",
+        "代办责任边界与分级落地框架",
         "AI AGENT"
       ],
       "sources": [
         {
           "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sTXFKa1NXMXB4VWV0RUhFQWtRYjNkN0g3THNucGJ5NUtKZ1B3TGxTMGlnS3pra2R2azBNRTB4TEU0N1FQSVNoVUZIcVVkMXpZOEVQSWVza3BQclBFSFZV?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByOWdRMVVRNjJXaGJnN09CZUhBTTd4eTNHazA0NmNVOGlDVl9pamV1UHN6dnlrTW1sQnBhbTYtRWFmVnVSdTRnakhiYUJscGNSTDhaU0FlZmVORnA2NG5F?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 08:43:44 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 16:23:01 GMT"
         }
       ],
       "sourceCount": 1,
@@ -177,325 +214,28 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-5-aiagent写代码后面试为何转向代码审查与自动化评测",
-      "title": "AI Agent写代码后，面试为何转向代码审查与自动化评测",
-      "canonicalSignal": "AI Agent写代码后，面试为何转向代码审查与自动化评测",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "AI Agent写代码后，面试为何转向代码审查与自动化评测 CSDN。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "AI Agent写代码后",
-        "面试为何转向代码审查与自动化评测",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yQ05hSzNhZnVKd3lrbHZETWNjTW5xWjBzWHc3Mk9ZSHNrY1JBNzhvUFVxMHU5dmJFN0lfcTBIbDVqdURSTUpuZGNHUmxSVVM4MHpiRUc5SDVEYVpoa3Aw?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 13:52:15 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "CSDN"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-7-aiagent开发核心部件与分级学习路线从循环到工程化落地",
-      "title": "AI Agent开发核心部件与分级学习路线：从循环到工程化落地",
-      "canonicalSignal": "AI Agent开发核心部件与分级学习路线：从循环到工程化落地",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "AI Agent开发核心部件与分级学习路线：从循环到工程化落地 CSDN。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "AI Agent开发核心部件与分级学习路线",
-        "从循环到工程化落地",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4enpxMm9rcTRFZEtOSW92U1pBdjl1azNwRllDY3JxQURHcmk0Z3pfMlM4YUlTbklwMUxISHgtN2lDdENwcDEzOWFISmtJaDZhZ1FFeVFYXzVXQjRCWXVJ?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 10:19:23 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "CSDN"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-25-deepseekminimaxkimi跑步入局为何基模厂商全都盯上了机器人",
-      "title": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
-      "canonicalSignal": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？ 36Kr。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "DeepSeek、MiniMax、Kimi跑步入局",
-        "为何基模厂商全都盯上了机器人"
-      ],
-      "sources": [
-        {
-          "name": "36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GMm13U3RVRkFmRHptd2ZuZ0VDck5RQU9qZWJGVTh2elhQVWhPWjJEM3M0RWF0Y3RxbFZXcHh4dXZMRjRuS3RQN0Fpa3BWdw?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 09:17:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "36Kr"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-10-fptschoolvinh提供aiagent和vibe编码应用程序的培训用于设计数字",
-      "title": "FPT School Vinh 提供 AI Agent 和 Vibe 编码应用程序的培训，用于设计数字学习材料。",
-      "canonicalSignal": "FPT School Vinh 提供 AI Agent 和 Vibe 编码应用程序的培训，用于设计数字学习材料。",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "FPT School Vinh 提供 AI Agent 和 Vibe 编码应用程序的培训，用于设计数字学习材料。 Vietnam.vn。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "用于设计数字学习材料",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHE5amNBVmNIWDVBemZXdThSMHZ2T0VsS0psbnA0QnBKT1hhaUhXbEVkMDNEekdqaUU3dGhVUkJ5N1oyNzVydTBlZjdZQkN5OU1YeWN3bkhWSFlxV0ZNRzJiSTVJNWg4enpuZ3paajlfaEdTZDNWVFlvOWJrckRma0RFUVRzR05wal9PN0t6V2xSYmZlRHZOc0tha0ZtWXBTeS1lMkY4UnBsdmM?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sat, 05 Dec 2026 18:53:50 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "Vietnam.vn"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-8-mcp工具链aiagent无源码二进制逆向的可复现实践",
-      "title": "MCP 工具链 + AI Agent：无源码二进制逆向的可复现实践",
-      "canonicalSignal": "MCP 工具链 + AI Agent：无源码二进制逆向的可复现实践",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "MCP 工具链 + AI Agent：无源码二进制逆向的可复现实践 CSDN。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "MCP 工具链 + AI Agent",
-        "无源码二进制逆向的可复现实践",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFM0lveWZKcEN1ODBHVTI3VVZOR3ZpRktpWFpMSUZaUUZsdUFDV1pUaVUtdnpyRWFlc0ttQVdnSzRvWHVSSHE4V3NuM1J3alVtcURyQ21FajhsSnZXeGY4?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 10:46:43 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "CSDN"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-2-openaiandanthropicfoundweaknessesininterne",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "canonicalSignal": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "id": "2026-12-07-9-aiagent分级学习路径按认知复杂度突破开发瓶颈",
+      "title": "AI Agent分级学习路径：按认知复杂度突破开发瓶颈",
+      "canonicalSignal": "AI Agent分级学习路径：按认知复杂度突破开发瓶颈",
       "category": "创新突破",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say 。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent分级学习路径：按认知复杂度突破开发瓶颈 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "OpenAI and Anthropic found ‘weak"
-      ],
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "tier": "主流科技媒体",
-          "publishedAt": "2026-12-05T14:49:32-05:00"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "The Verge AI"
-      ],
-      "verification": "1 个独立来源 · 中置信度",
-      "confidence": "中",
-      "risk": "自动聚合，仍需核对原始来源与语境",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-0-openaiandanthropicsaynewfoundcryptographyv",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "canonicalSignal": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "category": "创新突破",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "OpenAI and Anthropic say newfoun"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "tier": "主流科技媒体",
-          "publishedAt": "Sat, 05 Dec 2026 20:22:40 +0000"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "TechCrunch AI"
-      ],
-      "verification": "1 个独立来源 · 中置信度",
-      "confidence": "中",
-      "risk": "自动聚合，仍需核对原始来源与语境",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-24-quickbi数据分析智能体的可靠工程实践",
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "canonicalSignal": "Quick BI 数据分析智能体的可靠工程实践",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "Quick BI 数据分析智能体的可靠工程实践 InfoQ.cn。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "Quick BI 数据分析智能体的可靠工程实践",
-        "AI AGENT"
-      ],
-      "sources": [
-        {
-          "name": "InfoQ.cn",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52NjhfQkZJb1lXZ0JpSDdtZTZTSjFDdWVsR1Fvb2FzXzBaSVVjNkFHdE1pekxrUFcySmF2NjZDR19ZbHNhM0o1UFVma08tM2FFbGhrdzRiOGNQT0tiRmc?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 02:10:27 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "InfoQ.cn"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-1-youtubesaysitscuttingofffullyaitracksfroms",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "canonicalSignal": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "YouTube says it’s cutting off ‘f"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "tier": "主流科技媒体",
-          "publishedAt": "Sat, 05 Dec 2026 18:51:03 +0000"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "TechCrunch AI"
-      ],
-      "verification": "1 个独立来源 · 中置信度",
-      "confidence": "中",
-      "risk": "自动聚合，仍需核对原始来源与语境",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-9-npm包撑起私有aiagent研发平台从跑通到工程化",
-      "title": "npm 包撑起私有 AI Agent 研发平台：从跑通到工程化",
-      "canonicalSignal": "npm 包撑起私有 AI Agent 研发平台：从跑通到工程化",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "npm 包撑起私有 AI Agent 研发平台：从跑通到工程化 CSDN。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "npm 包撑起私有 AI Agent 研发平台",
-        "从跑通到工程化",
+        "AI Agent分级学习路径",
+        "按认知复杂度突破开发瓶颈",
         "AI AGENT"
       ],
       "sources": [
         {
           "name": "CSDN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCTVVLRUFucXBWbWRYYUFESWFLS1A5dk50R2FLaXUyWWdBN0l3ZkM2VmJ4QXlQQlA4U19vWFNDeGl1c0taU3I4N3hlVFpYTDJhTy02WGZpNUdWS3NxSXM4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8teVFUbE42WWNqZXI4VGdMR01zbjJFeG9ibjExVVltTlp5WTdHeEhRVE1ram9kZFMybm13alBRVzRidFpRcWJaQWYzeTZIMWthYkw2bllxS3ZJWkkxN0RZ?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 07:20:59 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 10:22:51 GMT"
         }
       ],
       "sourceCount": 1,
@@ -508,134 +248,33 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-21-同事一把年纪了还沉迷网络梗怎么回事感受到归属感的现代人图书",
-      "title": "“同事一把年纪了还沉迷网络梗，怎么回事？”……感受到归属感的现代人【图书】",
-      "canonicalSignal": "“同事一把年纪了还沉迷网络梗，怎么回事？”……感受到归属感的现代人【图书】",
-      "category": "中文热梗",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "“同事一把年纪了还沉迷网络梗，怎么回事？”……感受到归属感的现代人【图书】 매일경제。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "“同事一把年纪了还沉迷网络梗",
-        "怎么回事",
-        "”……感受到归属感的现代人【图书"
-      ],
-      "sources": [
-        {
-          "name": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xTnlqS01TTktxV3lXSE5PZUtpY1c2ZWR2Xzdvb0ZDT3RCM256a0E5R0xPQjFGRHdnU2swbmNpZVZKbnd1bllkREpNYzdPemV5Tnc?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sat, 05 Dec 2026 20:56:39 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "매일경제"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-20-两京十五日主创走红毯一众人现场玩起了朱瞻基的热梗李乃文淡淡道出郑中基",
-      "title": "《两京十五日》主创走红毯，一众人现场玩起了“朱瞻基”的热梗，李乃文淡淡道出“郑中基",
-      "canonicalSignal": "《两京十五日》主创走红毯，一众人现场玩起了“朱瞻基”的热梗，李乃文淡淡道出“郑中基",
-      "category": "中文热梗",
-      "priority": "B",
-      "status": "再热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-05",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "《两京十五日》主创走红毯，一众人现场玩起了“朱瞻基”的热梗，李乃文淡淡道出“郑中基 网易新闻客户端。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "《两京十五日》主创走红毯",
-        "一众人现场玩起了“朱瞻基”的热梗",
-        "李乃文淡淡道出“郑中基"
-      ],
-      "sources": [
-        {
-          "name": "网易新闻客户端",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pTVlhYWV0WmpwTGFaLWg5VEhhMzBzZU1ZamhUVWFBbWlWQWFWbW52NW1QZm5NZ3RPdkVYV2FKQkk3UDUzUko0aEh2aWxFaGVQYzN6TmgwQ21sZXZENVRSaEt5bWs?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 09:44:32 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "网易新闻客户端"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-18-咬文嚼字编辑部发布2026年十大流行语",
-      "title": "《咬文嚼字》编辑部发布“2026年十大流行语”",
-      "canonicalSignal": "《咬文嚼字》编辑部发布“2026年十大流行语”",
-      "category": "中文热梗",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "《咬文嚼字》编辑部发布“2026年十大流行语” 凤凰网。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "《咬文嚼字》编辑部发布“2026年十大流行语”"
-      ],
-      "sources": [
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5taDBySUlwYzdaRWV2X1A1VGFvS0pVSFREOWRGaVNLOGNrdXNsWnJMMElrbWdmQ05FSUpWRExDbVdfMzFocklaSl9KdlA?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 00:30:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "凤凰网"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-3-从aws到银行再到区块链agent究竟该用什么支付",
-      "title": "从 AWS 到银行，再到区块链： Agent 究竟该用什么支付？",
-      "canonicalSignal": "从 AWS 到银行，再到区块链： Agent 究竟该用什么支付？",
+      "id": "2026-12-07-10-aiagent时代技术面试从手搓代码到代码审阅与自动化评测",
+      "title": "AI Agent时代技术面试：从手搓代码到代码审阅与自动化评测",
+      "canonicalSignal": "AI Agent时代技术面试：从手搓代码到代码审阅与自动化评测",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "从 AWS 到银行，再到区块链： Agent 究竟该用什么支付？ Odaily星球日报。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent时代技术面试：从手搓代码到代码审阅与自动化评测 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "从 AWS 到银行",
-        "再到区块链",
-        "Agent 究竟该用什么支付",
+        "AI Agent时代技术面试",
+        "从手搓代码到代码审阅与自动化评测",
         "AI AGENT"
       ],
       "sources": [
         {
-          "name": "Odaily星球日报",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hTzNXWXQwSzBvWjFfOU5kM0JrNEU5SkNlbG9UNFZtd1NSWlA1X2JfSlh4R0U3SHJEXzEtcHBrVGI2RXcxYkhjczVlVzZPREItdm5zVQ?oc=5",
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44R1RtSjExbHphMkxQWkJmN3V2VHV0WGNDOHdjRUtXeXBOQ0lSTy1KeWNBaUlMS1pBSXE5NW5mRDJoZTZnSHdfTzZCbWwzZnZXajFydFRKVDNYZ2tncF8w?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 02:59:00 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 04:47:37 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "Odaily星球日报"
+        "CSDN"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -643,164 +282,33 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-16-企业带着机器人员工去出海",
-      "title": "企业带着“机器人员工”去出海",
-      "canonicalSignal": "企业带着“机器人员工”去出海",
+      "id": "2026-12-07-11-aiagent核心术语全解析从llm到多智能体的概念地图",
+      "title": "AI Agent核心术语全解析：从LLM到多智能体的概念地图",
+      "canonicalSignal": "AI Agent核心术语全解析：从LLM到多智能体的概念地图",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "企业带着“机器人员工”去出海 上观新闻。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent核心术语全解析：从LLM到多智能体的概念地图 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "企业带着“机器人员工”去出海"
-      ],
-      "sources": [
-        {
-          "name": "上观新闻",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUmgtV3AtZGZnM1Q4TGYzdm0zVktXenJ3ejhlakx3ZnZ1WFVtcWtlb0N3VWI1R2F1WFR4ZlNRSThKdC1tc3FLekFNTEVYN1d2WGw5dEZLMlFXQQ?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 00:06:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "上观新闻"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-13-国产gpu迎来重大突破摩尔线程完成2万卡交付大模型训练集群成功点亮",
-      "title": "国产GPU迎来重大突破！摩尔线程完成2万卡交付：大模型训练集群成功点亮",
-      "canonicalSignal": "国产GPU迎来重大突破！摩尔线程完成2万卡交付：大模型训练集群成功点亮",
-      "category": "创新突破",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "国产GPU迎来重大突破！摩尔线程完成2万卡交付：大模型训练集群成功点亮 驱动之家。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "国产GPU迎来重大突破",
-        "摩尔线程完成2万卡交付",
-        "大模型训练集群成功点亮"
-      ],
-      "sources": [
-        {
-          "name": "驱动之家",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwTTdqWi1fQkNIckJORE9VUWJfeXA2OFltc1B0bDR5b0x4Y0VMN2dwSnFEQS1UY1RoUXA3Q0ZJUTMyZU8yd0VWRTVIX0hqeDVCMkg2aE5sMnU?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 10:52:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "驱动之家"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-27-国产机器人上门帮你扔垃圾经查新为全球首款",
-      "title": "国产机器人上门帮你扔垃圾 经查新为全球首款",
-      "canonicalSignal": "国产机器人上门帮你扔垃圾 经查新为全球首款",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "国产机器人上门帮你扔垃圾 经查新为全球首款 www.itsdw.cn。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "国产机器人上门帮你扔垃圾 经查新为全球首款"
-      ],
-      "sources": [
-        {
-          "name": "www.itsdw.cn",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84Z0dIcV9HMXJnX2ZLNDhiT0tsY3c1cTZfZnVPTXpNaXpwOWszQ2JfckYydGV3NTU4UlFkZ3Z5ZzZ1WFhqN3dfcUhmS0E?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 02:34:00 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "www.itsdw.cn"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-23-大模型后训练areno训推一体架构设计aicon北京",
-      "title": "大模型后训练：AReno 训推一体架构设计｜AICon 北京",
-      "canonicalSignal": "大模型后训练：AReno 训推一体架构设计｜AICon 北京",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "大模型后训练：AReno 训推一体架构设计｜AICon 北京 InfoQ.cn。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "大模型后训练",
-        "AReno 训推一体架构设计｜AICon 北京"
-      ],
-      "sources": [
-        {
-          "name": "InfoQ.cn",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mMEJ2M2FJb3FrRU5rX3UtVmxzbF9zZnRYSW9Gcm91d3hCRW1hVVpRVUtZUEhNMC1zQ1pEOTlYX19mYzlZeVVzYWFMQWUzVDdjSjZITDBkWGVFMUxRaEE?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 01:59:54 GMT"
-        }
-      ],
-      "sourceCount": 1,
-      "independentSources": [
-        "InfoQ.cn"
-      ],
-      "verification": "1 个独立来源 · 低置信度",
-      "confidence": "低",
-      "risk": "单一来源，需人工核验原文和传播范围",
-      "chainFit": "待核验"
-    },
-    {
-      "id": "2026-12-06-12-如何把aiagent用到可怕的强claudegrokbotgemini等",
-      "title": "如何把 AI Agent 用到“可怕”的强（Claude、Grok Bot、Gemini 等）",
-      "canonicalSignal": "如何把 AI Agent 用到“可怕”的强（Claude、Grok Bot、Gemini 等）",
-      "category": "AI 科技",
-      "priority": "B",
-      "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "如何把 AI Agent 用到“可怕”的强（Claude、Grok Bot、Gemini 等） 万维读者网。",
-      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
-      "keywords": [
-        "如何把 AI Agent 用到“可怕”的强",
-        "Claude、Grok Bot、Gemini 等",
+        "AI Agent核心术语全解析",
+        "从LLM到多智能体的概念地图",
         "AI AGENT"
       ],
       "sources": [
         {
-          "name": "万维读者网",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oQU0yaFpzaGZHMk1zb2loV2t3bG9Pa1Vhb1gyR2JXVElReFRnaS1JZjBoeHdBR2tYSXVZUFg4RDlhc0xIUndHTGNON2ZPYlhGLXBiSzhxbWppSmE2?oc=5",
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92M3JONWhlWXZzNlFOWGpzYWpKZl9BZzMwTGhnMGgtd08zVTNnZnJ4akZYS1diOTZWdndPdm1ZcWlNMGt0TEM1aWZ4UDdMT2lFc1RsMlo1ZVEwdFMyTzdN?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sat, 05 Dec 2026 16:11:00 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 16:46:19 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "万维读者网"
+        "CSDN"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -808,31 +316,33 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-26-小鹏iron人形机器人明年1月进入硬件量产阶段",
-      "title": "小鹏IRON人形机器人明年1月进入硬件量产阶段",
-      "canonicalSignal": "小鹏IRON人形机器人明年1月进入硬件量产阶段",
+      "id": "2026-12-07-13-aiagent核心知识与分级学习路线从最小循环到上线评测",
+      "title": "AI Agent核心知识与分级学习路线：从最小循环到上线评测",
+      "canonicalSignal": "AI Agent核心知识与分级学习路线：从最小循环到上线评测",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "小鹏IRON人形机器人明年1月进入硬件量产阶段 www.itsdw.cn。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent核心知识与分级学习路线：从最小循环到上线评测 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "小鹏IRON人形机器人明年1月进入硬件量产阶段"
+        "AI Agent核心知识与分级学习路线",
+        "从最小循环到上线评测",
+        "AI AGENT"
       ],
       "sources": [
         {
-          "name": "www.itsdw.cn",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLVl92Rm8wSFl3RzJPNzFrZFRGRC1neEQ1SUcyUlkya2dXd255YlZzYi1hWTlkZFdPVC1YQ0dTNjl0dnQ1eW1hMGQ5VnU?oc=5",
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wN2FNS3VVdF9qcXRIZERub250c1BBYUMzTm82U3hfY1RxSkRzQVd0TGFUS1pDOHR3RG1JQzRGaTdWU2pBSDZCeW1WaHkzdWZqd1ZIaVhuLVN4eTlnM2NF?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 15:29:46 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 02:21:22 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "www.itsdw.cn"
+        "CSDN"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -840,31 +350,33 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-14-抗癌重大突破48小时清除培养皿中的癌细胞ai立大功科技与健康",
-      "title": "抗癌重大突破48小时清除培养皿中的癌细胞AI立大功- 科技与健康",
-      "canonicalSignal": "抗癌重大突破48小时清除培养皿中的癌细胞AI立大功- 科技与健康",
-      "category": "创新突破",
+      "id": "2026-12-07-12-aiagent核心知识从工具调用到记忆规划的分级学习路线",
+      "title": "AI Agent核心知识：从工具调用到记忆规划的分级学习路线",
+      "canonicalSignal": "AI Agent核心知识：从工具调用到记忆规划的分级学习路线",
+      "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "抗癌重大突破48小时清除培养皿中的癌细胞AI立大功- 科技与健康 cnBeta.COM。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI Agent核心知识：从工具调用到记忆规划的分级学习路线 CSDN。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "抗癌重大突破48小时清除培养皿中的癌细胞AI立大功- 科技与健康"
+        "AI Agent核心知识",
+        "从工具调用到记忆规划的分级学习路线",
+        "AI AGENT"
       ],
       "sources": [
         {
-          "name": "cnBeta.COM",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WSXlSOUxpaHVQQXREWDhQQm9OTXRYc0FUZVZKMnNDM2tEdzgyUHQtNUZ6dHRGU1N3ZnlDUnRkLVpUSmFycWNkSWt1LUZ3dkhyQ3pRcW80eDVQaGVMcnh0eGFXLW0?oc=5",
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TSlpOaGx0Q3F0OThYd3dsS3lOcjlmN1drcjBTX21Id3hUdE0tb3lrY3dFQjZHeUlkdGQ1OGN0d2dYNllRVmVkcU9Rakg3Zll4ZFFidmpiOXlaR2FXdXBr?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 04:10:00 GMT"
+          "publishedAt": "Mon, 07 Dec 2026 05:59:41 GMT"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "cnBeta.COM"
+        "CSDN"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -872,28 +384,30 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-19-熟人局就是放得开黄子弘凡大胆玩梗直接收获张新成震惊表情包",
-      "title": "熟人局就是放得开，黄子弘凡大胆玩梗，直接收获张新成震惊表情包",
-      "canonicalSignal": "熟人局就是放得开，黄子弘凡大胆玩梗，直接收获张新成震惊表情包",
-      "category": "中文热梗",
+      "id": "2026-12-07-24-ai模型也会过度自信5张图看懂前沿技术细节爱可可爱生活clipstralmoloai",
+      "title": "AI 模型也会过度自信？5 张图看懂前沿技术细节|爱可可爱生活|Clipstral|MoLo|AI Agent|LLM_新浪新闻",
+      "canonicalSignal": "AI 模型也会过度自信？5 张图看懂前沿技术细节|爱可可爱生活|Clipstral|MoLo|AI Agent|LLM_新浪新闻",
+      "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "熟人局就是放得开，黄子弘凡大胆玩梗，直接收获张新成震惊表情包 新浪网。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "AI 模型也会过度自信？5 张图看懂前沿技术细节|爱可可爱生活|Clipstral|MoLo|AI Agent|LLM_新浪新闻 新浪网。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "熟人局就是放得开",
-        "黄子弘凡大胆玩梗",
-        "直接收获张新成震惊表情包"
+        "AI 模型也会过度自信",
+        "5 张图看懂前沿技术细节",
+        "爱可可爱生活",
+        "Clipstral",
+        "MoLo"
       ],
       "sources": [
         {
           "name": "新浪网",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40bzgxOW90VGVObDBEYmpTdWdtYzNXWjJTR1pfNEJXcnBqeUpjZlQxOG5BbERPdE9oVW9fTHRPMzJ1bTZBTjZhTzVIei1EWjFmQ01keGU2UE5PNkh6ZDN3aF9KNy1Qa2hhRVpZZkVoWllPUTA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wWllzRVFPVjdCOUFTN21RZTg5eS1PLTdiMmZldVloMklXVlNqN3JmWTNWNmdpVmt6RDZnLTcwS1ZRSV9KY2FnUDFoTlFXc0lBT05SelV1QmxNQmlPdFNuOEFYbw?oc=5",
           "tier": "聚合发现",
-          "publishedAt": "Sat, 05 Dec 2026 16:39:26 GMT"
+          "publishedAt": "Sun, 06 Dec 2026 22:03:00 GMT"
         }
       ],
       "sourceCount": 1,
@@ -906,32 +420,264 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-15-狼真的来了ai突破加密防线网安拉警报",
-      "title": "狼真的来了！AI突破加密防线 网安拉警报",
-      "canonicalSignal": "狼真的来了！AI突破加密防线 网安拉警报",
+      "id": "2026-12-07-43-amodei怒怼anthropic两张皮质疑altman劝诫ai限速疾呼别发疯",
+      "title": "Amodei 怒怼“Anthropic 两张皮” 质疑，Altman 劝诫 AI 限速、疾呼“别发疯”",
+      "canonicalSignal": "Amodei 怒怼“Anthropic 两张皮” 质疑，Altman 劝诫 AI 限速、疾呼“别发疯”",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Amodei 怒怼“Anthropic 两张皮” 质疑，Altman 劝诫 AI 限速、疾呼“别发疯” 36Kr。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Amodei 怒怼“Anthropic 两张皮” 质疑",
+        "Altman 劝诫 AI 限速、疾呼“别发疯”"
+      ],
+      "sources": [
+        {
+          "name": "36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15dHdVcVdVdGFuMHN3Tmt6RjlrVHlrb3dQWHBNR3l0M2V0SnBfMk05NGNtbXpnaklVT0xwemZTV3ZEX2xYUl9obkRkaVB4UQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Sun, 06 Dec 2026 21:56:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "36Kr"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-4-applecouldbuildanappstoreforaiagents",
+      "title": "Apple could build an App Store for AI agents",
+      "canonicalSignal": "Apple could build an App Store for AI agents",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest f。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Apple could build an App Store f",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "tier": "主流科技媒体",
+          "publishedAt": "2026-12-06T14:11:59-05:00"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "The Verge AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-0-cohereupdatesitsopensourcetranscriptionmod",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "canonicalSignal": "Cohere updates its open source transcription model, launches a nano version",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "launches a nano version"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "tier": "主流科技媒体",
+          "publishedAt": "Mon, 07 Dec 2026 14:00:00 +0000"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "TechCrunch AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-42-dario高喊ai刹车altman马斯克罕见同队支持杨立昆翻旧账7年前你就这么吓人",
+      "title": "Dario 高喊 AI 刹车，Altman、马斯克罕见同队支持，杨立昆翻旧账：7年前你就这么吓人",
+      "canonicalSignal": "Dario 高喊 AI 刹车，Altman、马斯克罕见同队支持，杨立昆翻旧账：7年前你就这么吓人",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Dario 高喊 AI 刹车，Altman、马斯克罕见同队支持，杨立昆翻旧账：7年前你就这么吓人 36氪。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Dario 高喊 AI 刹车",
+        "Altman、马斯克罕见同队支持",
+        "杨立昆翻旧账",
+        "7年前你就这么吓人"
+      ],
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0NHNzYXlrX0JIV1pIcGZ1aVlOalZCbzYyRno0aU5XSms4QXRwTjdBVGZMcjBFc1p3bWxYaUpRel9JNFRQdmlLTjhkUjFUUQ?oc=5",
+          "tier": "中文社区媒体",
+          "publishedAt": "Mon, 07 Dec 2026 03:37:01 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "36氪"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-8-flymeaios携手三大aiagent拓展移动ai办公新体验",
+      "title": "Flyme AIOS携手三大AI Agent，拓展移动AI办公新体验",
+      "canonicalSignal": "Flyme AIOS携手三大AI Agent，拓展移动AI办公新体验",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Flyme AIOS携手三大AI Agent，拓展移动AI办公新体验 凤凰网科技。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Flyme AIOS携手三大AI Agent",
+        "拓展移动AI办公新体验",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "凤凰网科技",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KRVJmWXdQNVFUVVJJNkg1TkhGTVRMd3RBUXhRUTdsWU13dUlJWUIzaHdZdTRkLWRwZk4zWlNMZm9vZ01KQUlEazJqaDI?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 09:46:05 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "凤凰网科技"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-6-openaischiefscientistwemustestablishastopp",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "canonicalSignal": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "category": "创新突破",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "狼真的来了！AI突破加密防线 网安拉警报 阿波罗新闻网。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worri。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "狼真的来了",
-        "AI突破加密防线 网安拉警报"
+        "OpenAI’s chief scientist"
       ],
       "sources": [
         {
-          "name": "阿波罗新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBTGRERjg3Ym9vSTlxMWZ1S01mS1lBMUl2cGRkVzg0MUN6WUZHVUtIaGpkdVVSb1VDVU50azFqQkgxOURIZ1h6aU5TZGtjZ3FOQnBxb2ROTjJKenFDcXc?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 01:52:39 GMT"
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "tier": "主流科技媒体",
+          "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "阿波罗新闻网"
+        "MIT Technology Review"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-2-pangramceosaysweshouldnotpretenditsaidetec",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "canonicalSignal": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Pangram CEO says we should ‘not"
+      ],
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "tier": "主流科技媒体",
+          "publishedAt": "Sun, 06 Dec 2026 16:32:36 +0000"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "TechCrunch AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-14-rea实战aiagent如何自动化逆向工程分析",
+      "title": "REA实战：AI Agent如何自动化逆向工程分析",
+      "canonicalSignal": "REA实战：AI Agent如何自动化逆向工程分析",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "REA实战：AI Agent如何自动化逆向工程分析 CSDN。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "REA实战",
+        "AI Agent如何自动化逆向工程分析",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92akFaNzM1TG9ZbzhRcGpOeTJWZzQ0Y2dHVmRxUkhlZkphX2V4SDd4M2lUc2NGaE16azNFTmJXYUxnT1NxaHE5MU93eHFTMExQZWtYN2p5bVlnWFZSLVg0?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 04:47:14 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -939,32 +685,97 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-11-用人工智能代理购买商品或支付账单专家称应先提升消费者素养",
-      "title": "用人工智能代理购买商品或支付账单？专家称应先提升消费者素养",
-      "canonicalSignal": "用人工智能代理购买商品或支付账单？专家称应先提升消费者素养",
+      "id": "2026-12-07-1-vibecodingstartupanythingshutsdownitsaiapp",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "canonicalSignal": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "用人工智能代理购买商品或支付账单？专家称应先提升消费者素养 The Straits Times。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "用人工智能代理购买商品或支付账单",
-        "专家称应先提升消费者素养"
+        "Vibe-coding startup Anything shu"
       ],
       "sources": [
         {
-          "name": "The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdUdfVDd0cEgxV1ItNjI3WXNKNFVndkxvRHZKZkdIcUtYbDJqdW1pbk5CejFfSzVOTmlXWkEwd0NzUGVBT09wd2RXM1FyMkJqVXNTZmc0Y1hBSGRjMDhvYlZoYjVkWE4zc2lxNjJnLUlJSXY3eF81eXVUS29zLVdPLVN1eDc2eWlnLVdUY2RnbkF3TEhrRTBrdE9HYlZicEN5SnBvOWRLd0lPb0dEcVVQd3BjcmJSTW1RZ0cydFMySmRuYnc?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sat, 05 Dec 2026 21:09:00 GMT"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "tier": "主流科技媒体",
+          "publishedAt": "Sun, 06 Dec 2026 21:42:49 +0000"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "The Straits Times"
+        "TechCrunch AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-3-welcometotheageofaiparanoia",
+      "title": "Welcome to the age of AI paranoia",
+      "canonicalSignal": "Welcome to the age of AI paranoia",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But tha。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "Welcome to the age of AI paranoi"
+      ],
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+          "tier": "主流科技媒体",
+          "publishedAt": "2026-12-07T07:30:00-05:00"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "The Verge AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-31-xpeng加码人形机器人单价或超30万元目标毛利率约50",
+      "title": "XPeng加码人形机器人：单价或超30万元，目标毛利率约50%",
+      "canonicalSignal": "XPeng加码人形机器人：单价或超30万元，目标毛利率约50%",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "XPeng加码人形机器人：单价或超30万元，目标毛利率约50% 디지털투데이。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "XPeng加码人形机器人",
+        "单价或超30万元",
+        "目标毛利率约50%"
+      ],
+      "sources": [
+        {
+          "name": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0hPT1d0Y0N6ODB6bzhtSjNzTFpkRXR5bVAwSWgwUEM4R3ZvODQzRG5aTWJiUVFPazhUQzVlTXFvQUw2VEhtdGZpNXMtVHdSLWkyckhGOERMcm5wX0VhdjZVUmFnbnRIZWIyRFFud09IQUVRX0R2SFJBZTNCNVRoYlN0NkhhOVVMdUNUVEluZnVZeU1HSkZpRmYzT2NpcG1xTWZjUDFYbFhHMWo0NlJtdEJIQWoxMklzLVJYOUFn?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 07:22:16 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "디지털투데이"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
@@ -972,32 +783,629 @@
       "chainFit": "待核验"
     },
     {
-      "id": "2026-12-06-17-美中科技战扩展到人形机器人中国企业主导全球市场",
-      "title": "美中科技战扩展到人形机器人，中国企业主导全球市场",
-      "canonicalSignal": "美中科技战扩展到人形机器人，中国企业主导全球市场",
+      "id": "2026-12-07-5-youtubeisdemonetizingaimusic",
+      "title": "YouTube is demonetizing AI music",
+      "canonicalSignal": "YouTube is demonetizing AI music",
       "category": "AI 科技",
       "priority": "B",
       "status": "新热",
-      "occurredAt": "2026-12-06",
-      "firstSeenAt": "2026-12-06",
-      "recentPropagationAt": "2026-12-06",
-      "summary": "美中科技战扩展到人形机器人，中国企业主导全球市场 1688澳洲新闻网。",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new li。",
       "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
       "keywords": [
-        "美中科技战扩展到人形机器人",
-        "中国企业主导全球市场"
+        "YouTube is demonetizing AI music"
       ],
       "sources": [
         {
-          "name": "1688澳洲新闻网",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pa2NIcXRMVEg2ZGNLQTNkYjFIRXNlV2pnbXh6MzhGbjJaRVlmNWN0WDR1QzZnZFpzdGVIa0Q0VElka1FSSjV5QkZ2N3V3cklMcm16VW5aVFBfQU1wTGJWNjJrVzFZRVE?oc=5",
-          "tier": "聚合发现",
-          "publishedAt": "Sun, 06 Dec 2026 02:01:32 GMT"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "tier": "主流科技媒体",
+          "publishedAt": "2026-12-06T11:21:15-05:00"
         }
       ],
       "sourceCount": 1,
       "independentSources": [
-        "1688澳洲新闻网"
+        "The Verge AI"
+      ],
+      "verification": "1 个独立来源 · 中置信度",
+      "confidence": "中",
+      "risk": "自动聚合，仍需核对原始来源与语境",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-30-ifast在新加坡交易所推出中国半导体和机器人etf",
+      "title": "iFAST在新加坡交易所推出中国半导体和机器人ETF",
+      "canonicalSignal": "iFAST在新加坡交易所推出中国半导体和机器人ETF",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "iFAST在新加坡交易所推出中国半导体和机器人ETF Moomoo。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "iFAST在新加坡交易所推出中国半导体和机器人ETF"
+      ],
+      "sources": [
+        {
+          "name": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLXRuLUdyUHQ3R29YX1RJcXltLWpmQnZvTWtidlVpcmwyQ2ZNcmdfVHRMclVMWDF2U1kyemk1MDZBa3hqb1FNb0cwcXdMcXZ4TzNlUmZ2UHhMcHpUR2VZYm1DRFA1Yld6Q1Y3cWMxdzdVM2hURjdnV2NsTmJHSmxmS0VYYmszcjh1UDd3NHRXQ19TVzFKLVBkcE5MbkxsRWg0dHhHREVuaS0yOGU0UWZWT2syRV9qY0k4VTF0dWttWnNqRG9BcTZGRWl2NGNwbF9TbUFKQzVn?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 02:59:40 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "Moomoo"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-35-培养流不削能玩一文看明白这个烂梗怎么来的",
+      "title": "“培养流”不削能玩？一文看明白这个“烂梗”怎么来的",
+      "canonicalSignal": "“培养流”不削能玩？一文看明白这个“烂梗”怎么来的",
+      "category": "中文热梗",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "“培养流”不削能玩？一文看明白这个“烂梗”怎么来的 懂球帝。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "“培养流”不削能玩",
+        "一文看明白这个“烂梗”怎么来的"
+      ],
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1peDFZQXFWU05uemFIN3hrbWVmNHBCWG9FdVBNd05qMkR6VWxTR1Z6SVpvM0NFVVFWa0pYTldkbUFTQ3RDRUpXMVBPSHVPeW1hZ0F4dVQwQQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 07:58:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "懂球帝"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-29-人形机器人进厂打工难99仿真1真实数据能否算清制造业roi",
+      "title": "人形机器人进厂“打工”难：99%仿真+1%真实数据能否算清制造业ROI？",
+      "canonicalSignal": "人形机器人进厂“打工”难：99%仿真+1%真实数据能否算清制造业ROI？",
+      "category": "创新突破",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "人形机器人进厂“打工”难：99%仿真+1%真实数据能否算清制造业ROI？ SmartHey。",
+      "why": "该条目具备明确动作，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "人形机器人进厂“打工”难",
+        "99%仿真+1%真实数据能否算清制造业ROI"
+      ],
+      "sources": [
+        {
+          "name": "SmartHey",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Nb3VoLVNwOEZyRXp1R1YtMF80SU1Bd0pib3hVUUdaeXlUUktSNlUzcU1lUjZjdjhYazVvV2VEYkJHdXNGV2k4MXVibGtWVTRxNDkyNzZhWVkzaHpXeVE?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 09:50:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "SmartHey"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "中"
+    },
+    {
+      "id": "2026-12-07-18-从aws到银行再到区块链agent究竟该用什么支付",
+      "title": "从 AWS 到银行，再到区块链：Agent 究竟该用什么支付？",
+      "canonicalSignal": "从 AWS 到银行，再到区块链：Agent 究竟该用什么支付？",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "从 AWS 到银行，再到区块链：Agent 究竟该用什么支付？ PANews。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "从 AWS 到银行",
+        "再到区块链",
+        "Agent 究竟该用什么支付",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "PANews",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ajNJWWZNdzVTMmFKWmpROHgzSkhBM3o0ZGRaT3dZR3dOSlpQX0x6dklPemVRSmQ3TDRiTFgta1JWSFBaVHlIMHcxZDRZaU8zbUN5aUtDNkdnM2I1cG5Mb2dzbzc1T0VGMU5DV3JsSnVZLUFEYUxCRGNmY3Bvd3c?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 10:01:51 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "PANews"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-7-从openroutercliagent用量榜单切入盘点2026年aiagent生态",
+      "title": "从 OpenRouter CLI Agent 用量榜单切入，盘点 2026 年 AI Agent 生态",
+      "canonicalSignal": "从 OpenRouter CLI Agent 用量榜单切入，盘点 2026 年 AI Agent 生态",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "从 OpenRouter CLI Agent 用量榜单切入，盘点 2026 年 AI Agent 生态 302.AI。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "从 OpenRouter CLI Agent 用量榜单切入",
+        "盘点 2026 年 AI Agent 生态",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "302.AI",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qSFVoMFIwcUpWV2NSbXVweW1Bb2U1NTZ2Z2hXZzZyZVFqNXBtQWRsS3laU3hBQTNELXIxc3NhTXlzUXN1UEs3TzR4ektWNTlyUTIydGYxQQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 11:19:54 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "302.AI"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-38-从代码生成到工程交付一场企业级aicoding挑战赛的实践观察",
+      "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "canonicalSignal": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察 InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "从代码生成到工程交付",
+        "一场企业级 AI Coding 挑战赛的实践观察"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KMl9FMnhaSW02V3MtMUtfdmRCZkx1YUI2WXhUQmpSRk1NN3dqU0NuVzRUcENxNGttVk40TERCR1o1VGRCRFk2amRxR0tzUjZIRk5qRktXbkhVMlh3OHc?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 11:03:18 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-39-从故障经验到可控进化京东gocselfevolvingagent实践aicon北京",
+      "title": "从故障经验到可控进化：京东 GOC Self-Evolving Agent 实践｜AICon 北京",
+      "canonicalSignal": "从故障经验到可控进化：京东 GOC Self-Evolving Agent 实践｜AICon 北京",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "从故障经验到可控进化：京东 GOC Self-Evolving Agent 实践｜AICon 北京 InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "从故障经验到可控进化",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NVVV1dlFFNzlHdEM1UVc4MWRGM2VqeXlRMWtNTTR4LXphUTZDeXg1blNobWUtNlVhTmNHNzhZWXFnZ19YYWVRbVFJTG9IcUJsZGRYMVBGLWlvSWN4ZFE?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 02:04:40 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-41-从真实agent负载到超节点推理m890优化与aspeed集群协同aicon北京",
+      "title": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon 北京",
+      "canonicalSignal": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon 北京",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "从真实 Agent 负载到超节点推理：M890 优化与 ASpeed 集群协同｜AICon 北京 InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "从真实 Agent 负载到超节点推理",
+        "M890 优化与 ASpeed 集群协同｜AICon 北京",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tbFh3MXl2NVhEaXVRQ2g1MVpHN1V6WFZFR1RHUDNHZjNEWGNtU1F0UlNEeWxNbmhfLURVMnZ5WWlDMlJ0aF9TeVBsUzdGR2s2UHVHaU9iSlR2ankxamc?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 08:42:27 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-20-企业自建ai应用开发平台有哪些绕不开的工程问题",
+      "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "canonicalSignal": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？ InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "企业自建 AI 应用开发平台",
+        "有哪些绕不开的工程问题"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WNWo3ZDNza0g3dF9ZVFZDajBzUVk1YlFlTlVZZWl3WWpyZF9tMGRwNFU3WFFaWEFUUENjR01HLWpRdmNxRDlTZVljYWRjRUJhaGlaN3lWdGZlcm8?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 03:52:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-17-内网服务公网访问实战aiagent打通链路与安全验收",
+      "title": "内网服务公网访问实战：AI Agent 打通链路与安全验收",
+      "canonicalSignal": "内网服务公网访问实战：AI Agent 打通链路与安全验收",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "内网服务公网访问实战：AI Agent 打通链路与安全验收 CSDN。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "内网服务公网访问实战",
+        "AI Agent 打通链路与安全验收",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "CSDN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ERkU0M1Y2WkQxalVkdG5hbFNobmNBZGN6akYxaFpEaEpnWmx4YzJYMmM4Vi02RGNmeE9yYWR0VnlQV0RPek5YczlIT1Z2X2dFYWxPX2V1S3NYX2U5cldF?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Sun, 06 Dec 2026 18:13:29 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "CSDN"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-25-国地中心首席科学家提出三道生死线人形机器人仍是小学阶段",
+      "title": "国地中心首席科学家提出三道生死线 人形机器人仍是小学阶段",
+      "canonicalSignal": "国地中心首席科学家提出三道生死线 人形机器人仍是小学阶段",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "国地中心首席科学家提出三道生死线 人形机器人仍是小学阶段 机器人大讲堂。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "国地中心首席科学家提出三道生死线 人形机器人仍是小学阶段"
+      ],
+      "sources": [
+        {
+          "name": "机器人大讲堂",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mSHVLTEctR1FxSU9sZHBjbWdRZ2RzeWxQenZrbDRPNk91OTk3X1JQV0FPZTNMQXJjUEZrUzV4MExGMElKRkRvVDRjRWZhQQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Sun, 06 Dec 2026 22:49:03 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "机器人大讲堂"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-45-夏普poketomo口袋同萌聊天陪伴ai机器人上新拥有傲娇嘴硬个性",
+      "title": "夏普Poketomo口袋同萌聊天陪伴AI机器人上新，拥有“傲娇嘴硬”个性",
+      "canonicalSignal": "夏普Poketomo口袋同萌聊天陪伴AI机器人上新，拥有“傲娇嘴硬”个性",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "夏普Poketomo口袋同萌聊天陪伴AI机器人上新，拥有“傲娇嘴硬”个性 凤凰网科技。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "夏普Poketomo口袋同萌聊天陪伴AI机器人上新",
+        "拥有“傲娇嘴硬”个性"
+      ],
+      "sources": [
+        {
+          "name": "凤凰网科技",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2U2FsM0hyRGt2U3gxVmhmUnRiOXFvT3oyZC1lcWM2RkJzcHF0dkdlNzBzOURhbXBxZy11Z2U4bEZ5N1hLSkNlYnRMaks?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 11:44:31 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "凤凰网科技"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-33-大巴正在尝试突破曼联大巴表情包上线快来试试吧",
+      "title": "大巴正在尝试突破！“曼联大巴” 表情包上线，快来试试吧~",
+      "canonicalSignal": "大巴正在尝试突破！“曼联大巴” 表情包上线，快来试试吧~",
+      "category": "中文热梗",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "大巴正在尝试突破！“曼联大巴” 表情包上线，快来试试吧~ 懂球帝。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "大巴正在尝试突破",
+        "“曼联大巴” 表情包上线",
+        "快来试试吧~"
+      ],
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80OHBsblUxczRiUDVxb19sU0Z1UjlkTzVGQVhOX2s0RUdHUXFkWWlocUw3YlFDdUljeHM5eGw0ZlFuaWZKa2pPc2ZpSHRZUmM4aG9FdnZZZw?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 08:29:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "懂球帝"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-32-帕夫洛维奇赛前谈网络梗拜仁迎战布拉格斯拉维亚足球新闻",
+      "title": "帕夫洛维奇赛前谈网络梗，拜仁迎战布拉格斯拉维亚_足球新闻",
+      "canonicalSignal": "帕夫洛维奇赛前谈网络梗，拜仁迎战布拉格斯拉维亚_足球新闻",
+      "category": "中文热梗",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "帕夫洛维奇赛前谈网络梗，拜仁迎战布拉格斯拉维亚_足球新闻 懂球帝。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "帕夫洛维奇赛前谈网络梗",
+        "拜仁迎战布拉格斯拉维亚_足球新闻"
+      ],
+      "sources": [
+        {
+          "name": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9heVg3MjFQempQRjhReTc2VGJiNF9kanRVVzAtRWpFN2tNTkZkMzZNWXBNaEx4TGJDdFdSOVZsVmZxYnFVLWliOHZ2ZU50dw?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 12:04:00 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "懂球帝"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-37-把ai编程智能体装进同一个工作台开源多agent调度平台milletcode实践",
+      "title": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "canonicalSignal": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践",
+      "category": "创新突破",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "把 AI 编程智能体装进同一个工作台：开源多 Agent 调度平台 Milletcode 实践 InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "把 AI 编程智能体装进同一个工作台",
+        "开源多 Agent 调度平台 Milletcode 实践",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWGxHQzdkbHRobVByMWtQV1pEOEVoMEp2TnZreXd1c0pKVk1mREs0NlJZamhHNUVya3dqb1p3WHVZS0kzakNqdEJPcHFlbC1oZnNtU2hyV3paQ2JtWVE?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 08:27:24 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-27-未来感人形机器人亮相纽约街头售价八点九万美元支持多语种",
+      "title": "未来感人形机器人亮相纽约街头 售价八点九万美元支持多语种",
+      "canonicalSignal": "未来感人形机器人亮相纽约街头 售价八点九万美元支持多语种",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "未来感人形机器人亮相纽约街头 售价八点九万美元支持多语种 机器人大讲堂。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "未来感人形机器人亮相纽约街头 售价八点九万美元支持多语种"
+      ],
+      "sources": [
+        {
+          "name": "机器人大讲堂",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoWEZCX3hvbUp4S1hheURUY0FFVGdsaXVaMjJpQjgyUUZ2X0I4Uzg2YWZXYlJDemJObm1aRDFnSkNXeVJBVnItb3VBYjBKQQ?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Sun, 06 Dec 2026 22:49:03 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "机器人大讲堂"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-34-株洲文旅没删网友玩梗这就是姿态",
+      "title": "株洲文旅没删网友玩梗，这就是姿态",
+      "canonicalSignal": "株洲文旅没删网友玩梗，这就是姿态",
+      "category": "中文热梗",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "株洲文旅没删网友玩梗，这就是姿态 凤凰网。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "株洲文旅没删网友玩梗",
+        "这就是姿态"
+      ],
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jSkl4Q3RSWE52NGs1dEVzY1M3RUxYbHB4alh1UDJOdkFoTkozQnFFMkk5Q0RwV0VtMzhTaEtyREFEelVfQmFOeWJVcHM?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 13:16:17 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "凤凰网"
+      ],
+      "verification": "1 个独立来源 · 低置信度",
+      "confidence": "低",
+      "risk": "单一来源，需人工核验原文和传播范围",
+      "chainFit": "待核验"
+    },
+    {
+      "id": "2026-12-07-40-瞄准智能体算力底座armagicpu与opencloudos9完成兼容认证",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "canonicalSignal": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "category": "AI 科技",
+      "priority": "B",
+      "status": "新热",
+      "occurredAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "recentPropagationAt": "2026-12-07",
+      "summary": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证 InfoQ.cn。",
+      "why": "该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。",
+      "keywords": [
+        "瞄准智能体算力底座",
+        "AI AGENT"
+      ],
+      "sources": [
+        {
+          "name": "InfoQ.cn",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mQWdycDU5YmIydTkxUzFxR0s2ZS1aZlVpeXNDZE1ianFFTTh0QlRncmlkZzFXNGMtYmtZZS1QV2ZrdlJMUVRLaFllcDNJaWRGa0R6ekRWN1BDbjh1aWc?oc=5",
+          "tier": "聚合发现",
+          "publishedAt": "Mon, 07 Dec 2026 11:03:18 GMT"
+        }
+      ],
+      "sourceCount": 1,
+      "independentSources": [
+        "InfoQ.cn"
       ],
       "verification": "1 个独立来源 · 低置信度",
       "confidence": "低",
