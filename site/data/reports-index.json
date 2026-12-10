@@ -1,6 +1,10 @@
 {
   "reports": [
     {
+      "date": "2026-12-09",
+      "title": "Signal Desk · 2026-12-09"
+    },
+    {
       "date": "2026-12-08",
       "title": "Signal Desk · 2026-12-08"
     },
@@ -933,5 +937,5 @@
       "title": "LIU冀杨的科技日报"
     }
   ],
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-09"
 }
