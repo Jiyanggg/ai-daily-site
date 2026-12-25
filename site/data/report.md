@@ -1,368 +1,368 @@
-# Signal Desk · 2026-12-23
+# Signal Desk · 2026-12-24
 
-优先查看：爱疯18；Meta Muse；2026 AI Agent开发学习路线：从小白到全栈，抓住红利！。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。
+优先查看：爱疯18；Meta Muse；Figure启用400台人形机器人训练场 分组测试学习算法。先核对独立来源、原始发布时间和链上创建时间，再判断是否值得继续追踪。
 
 ## 今日重点关注
 
 ### 1. [S级] 爱疯18
-- 类别：中文热梗 · 状态：再热 · 日期：2026-12-23
+- 类别：中文热梗 · 状态：持续传播 · 日期：2026-12-24
 - 摘要：‘爱疯18’把现实产品发布与《爱情公寓》旧台词、胡一菲擀面杖手机画面重新接在一起。
 - 为什么值得看：旧影视记忆有现成台词、人物和画面，现实事件提供了再次传播的触发点。
-- 验证：9 个独立来源 · 高置信度（Vietnam.vn, cnBeta.COM, mobidevices.com, www.itsdw.cn, آي-فون إسلام, 搜狐网, 新浪网, 泡泡网, 驱动之家）
+- 验证：5 个独立来源 · 高置信度（Vietnam.vn, cnBeta.COM, mobidevices.com, آي-فون إسلام, 搜狐网）
 - 检索词：爱疯18, 胡一菲, 擀面杖手机, IPHONE 18 MEME
 - 风险：影视版权、商标和人物形象风险 · 链上适配度：高
-- 来源：[新浪网](https://news.google.com/rss/articles/CBMic0FVX3lxTE11aHZVaTdyYXF5TDR2YTFfUnZueWpoVjRWN0d3dUl2RmxON1RRc1lLVldsOFBWbDhuRW1QWTJUR1FaS2phQ1dkc2d3azZzRXktci1uNXlISU1faEJ1YndQR0M0Q3FJaV9NLXRTOUVMUFE3SjQ?oc=5), [驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMzdPODV1R1lfX3NQWEJxWVdORkRJWG12TUljN2R2d0FSMWV6MzZjUlN4cUtwc3VyQkVlZzVzT3FtQUFlSUlEeFdfcXh4MU04ZUFHM1lPb2k?oc=5), [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGtEX184Z1ViNTRzYVE2dVE4LTlvaVRzaEttMk9CdnRHb2Y2UmhYNUpPUGM1S2EtREpjdlNvQ0JMQlNLN1piU3YwTEtkZWttNFJCemxpbXkwcUdBNlpJa19UU0tJaDdRVDU1aXZPNXl1bEczck1MY3NadUZybXItVHZ2WFdtMDN4dHRheWsydjZmTHNOdVNMZHAzdGhfZlJtVmxNR1NJM21Mb0xXMnhPc052T2FJUQ?oc=5), [آي-فون إسلام](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVE1QQU5TclM4YU1fOEZiX2hvTW44Nks1T0U5YXlWNkZTb2ZKc0V2dkJlcV9mcE1nRDNXcFZRMF9EN3JqeTVlckxDNUhYSjhHT0oxRk80ZFNvUDB1MmJKbVZzQzNOcDBOREVFazJ1UVFyR2Z5UmtZRjRQU3FxRl82Y3UyNXN6NGtJbm1ud1dUdDNHd3ZEQzRWLVEzVFI2cnpkUXgxWllKWFp0c05uZkEzZTI3ei1MVmk5VmFB?oc=5), [搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnpaOXlXZGJtQno1R1I3MEJTbU9NV3dSUVJYaDZvVVhDWDVfZkRMTHZISi0yMURyOXQ5ZmxLVExsZVhLazYtcEtNcXM3N3RzaldId1BLTFZUTWZKY0xsTEdjdndDNXZGYlNHdnppcW1IUzgyR0lLV3RkbGJGTURveWhfVmN4QjJR?oc=5), [cnBeta.COM](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ITG5vaWRkZ0FxZE45Wnp5V2MwOS1zZUFzMDFNLW44blJLTjA3aUFQV0ZsdmlJZDFMSUFzMUM3cV84TUdLYzlEby1VSUc0MVZ3bXNCZ196QQ?oc=5), [www.itsdw.cn](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZY0FaT1Z0NVRXMllvQ1JxUnlRMm03TEZUa1lWQXZNMXlHb1Ryc1I3OUpybDAyQXZlUlBGbTBhbUJIQzdablNjSkRvTEE?oc=5), [泡泡网](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRkUtYjg5UWJQTmxId1MzeTkwZDI1Q3dDYlhSOVlVbUFXOW9vU0l1d0xEbExMVzlSY0RKZ0N6SGI5S2V5bU1pYWItclZCeDBMdHpfWUlR?oc=5), [mobidevices.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE41d005NzRnQkRyYW8yQ3lkVjZNV0Z5N2ZhQUlIV0Y5OGlrVzduOGFmSDdWT25nLVotWWZhM0luOGFMLWx3MkNmcGRvVGoyTVp5U2l6ejI0bUVpcGRFVldvdkd3d0dUby1R?oc=5)
+- 来源：[cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4taXFsaWRNam1tUzlPZlVJejVsaUY1OGNOTmJGX2MtbHdzR1hmbktDRVRiQkJuR0VGSVAybHpjeEhncm84UzQyWTFYemc0cGNNOGZkbmlmU0pTaUhjdzloaA?oc=5), [آي-فون إسلام](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWVZZSFRISEV1RmdycG1nR0RwWFZKdGE0bUpDdHFVQ2twemJVVTdiZS03bzRKTDRqdFhzZkxlYW12SHFqeXNUWVYta1JSN2YyM3RfUDBORUx4SDRfNzk1R08tZ05QUlVKZVpPWjJSd2p4MENLcFdaMVhaa3B1Z2dCZ09qZTFrbFgzak56WmdWWUx5QQ?oc=5), [搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaVRaOW9oRUp5VTkxYjUyU3F2ZUFzZ0FzSkRnbTlmNGdpWHdTOTVqTU1ST0ZOdVVCNWdOZVhIWUxWRlNuRWFta2FRc0lkcTNRWmNxUFRHbXlzdDFJNm5NazZidFozeW1XS1FQMnBzcVFFNjRSLUpaYm96UEItU0dTemxEaHQ2UU5y?oc=5), [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1FPN19qLU9TcXVtdkNZY3NCcGVxSU9FUUZiZ2hqZDhvVS03d3M3QnBKQWJaR1hURk9XYTdxZEtLNDdDWlNDcGpKMGNHeWtsNUQ0WEdyb1c2UktoRzBQODNkQUhEdmE1Z2gwdnRuRWtJb2VRMHhPcFNhVlFrMDZmRkNVZFZyakQ4SzA0Mw?oc=5), [mobidevices.com](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlbXNFSzVJaGJseDJTNVNrYkFaNmpfS01JbElpbmQ4YVJ3SnlZOVRpUGxYUml6eU9HM3VmNUhOaFFvcWZ2VDRuVExoWEZzZ25iTzVQT19iMW0wTU9mOXhGYzRfTmt1dnZVS3B4cDBsd1NNUTlMMzlJ?oc=5)
 
 ### 2. [A级] Meta Muse
-- 类别：AI 科技 · 状态：再热 · 日期：2026-12-23
+- 类别：AI 科技 · 状态：持续传播 · 日期：2026-12-24
 - 摘要：Meta Muse 被描述为可以在桌面环境中执行操作的 AI 助手，叙事重点从‘会聊天’转向‘AI 有手了’。
 - 为什么值得看：‘AI 有手了’是短而直观的产品叙事；桌面操作、文件和应用控制也给二创留下了明确动作。
-- 验证：3 个独立来源 · 高置信度（CSDN, www.itsdw.cn, 潮起网）
+- 验证：3 个独立来源 · 高置信度（VOCO News, VOI.ID, 财联社）
 - 检索词：META MUSE, DESKTOP AGENT, COMPUTER USE
 - 风险：产品名、品牌和功能真伪需核验 · 链上适配度：高
-- 来源：[潮起网](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jWURMX0hDdTVFUElsdHZwa2JMUHV4elhEMnZ6dzdhM2NZQVROdFRoRHNIcjRQb0txSWtYdV9Dc0FfYlhON2k3Z3c1c1R2aTZpRFlHdDNiSXgzWFRiZmcyR2VQX1F5S3M?oc=5), [www.itsdw.cn](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VbHd3azBOVFFyUHd5UEZJd3d3ZXFRX20ySFRiNEM0bDY5TTJOSDMyRk1hYmRWR0YxSnlJUUhkUkdLZXgxMEpRNkVlS04?oc=5), [CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVRmtmbmdfcFJkZVBiTUhlaUljS0FZM3FoVEpRTlpIQ1RKNlQxSUh5ajdudFZPdXN6Wnd6a3JYS2JiaHlFYmtCRFh4LVgtTjRIMlJfS3BsMVMyYnJBZXJB?oc=5)
+- 来源：[财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GMHozNTZ2cmVWNHdBdjRBMTBydlV3TVF1VVBGSkxqZjJIc1ZOb3NFSTVUZ2d1aVVVYUlNN0liX2NWQTVHd3B1Tg?oc=5), [VOI.ID](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zSUdDSENvUXJIbjRDNmdxYUZYRGZZRklOaWNCSlZiVGlqSDBCRlRNVDhfNjdQWjZmZHQwQTJhQU5nSzJIOE9QMnZVdjB0S0E?oc=5), [VOCO News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1MRGF4dHdVcVlPcXBhRllMWHMzWDU0bVpXYTVOWlctMTc0azNfT3dGNWp0UHFTMGhqU2N1SlNjelRlMGl1dHFQWGI2TXZjQ0EwTVBfYTRMV1BNSUp1eWdIRk9DM2NsZUpheHpoTXZGVktBYU52ajd1bk1IUHktOFE?oc=5)
 
-### 3. [B级] 2026 AI Agent开发学习路线：从小白到全栈，抓住红利！
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：2026 AI Agent开发学习路线：从小白到全栈，抓住红利！ CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：2026 AI Agent开发学习路线, 从小白到全栈, 抓住红利, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE44NE9pVktMWlA2ajFMSzdja1Rwb0drajNPMnBpSXcxVS0yY2xIYVFqay04TU5jd2l0eTMzdmxiV2VaNW9sRUFFMEd1YjU2SkNTSkxpVGthSUN2dnkyZW9F?oc=5)
-
-### 4. [B级] 3人团队配AI Agent，5.5天运维零人工干预训出87B基座：Prime Intellect首秀自动化预训练
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：3人团队配AI Agent，5.5天运维零人工干预训出87B基座：Prime Intellect首秀自动化预训练 BlockBeats。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（BlockBeats）
-- 检索词：3人团队配AI Agent, 5.5天运维零人工干预训出87B基座, Prime Intellect首秀自动化预训练, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[BlockBeats](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IS19lLXFFVUZtdmV1MTczVkgycnNrMmpNMXR1cnlEZngtcS1pc0J4a2dtUWdzOU1INk02ZUZaZnFVLXQ1Qk5PS04wRUFiT3BiYmJIYUx3?oc=5)
-
-### 5. [B级] 400台机器人24小时练洗碗，每5分钟集体升级，Figure AI死磕真机强化学习
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：400台机器人24小时练洗碗，每5分钟集体升级，Figure AI死磕真机强化学习 36Kr。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（36Kr）
-- 检索词：400台机器人24小时练洗碗, 每5分钟集体升级, Figure AI死磕真机强化学习
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ROWZyN2dzajRpNGNzWnRoelBEZUJDMERJYW9vSWVTZW9xTkNfbGt1RVRzNkxQa0NzQ2swN3F3UmJBSUV1MDZDUUhMVTdtQQ?oc=5)
-
-### 6. [B级] A Sonnet for Another Machine
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 高置信度（OpenAI News）
-- 检索词：A Sonnet for Another Machine, AI AGENT
+### 3. [B级] Figure启用400台人形机器人训练场 分组测试学习算法
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Figure启用400台人形机器人训练场 分组测试学习算法 Moomoo。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；已有多个独立来源交叉出现。
+- 验证：2 个独立来源 · 高置信度（Cryptopolitan, Moomoo）
+- 检索词：Figure启用400台人形机器人训练场 分组测试学习算法
 - 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[OpenAI News](https://openai.com/index/surprising-agent-behavior-in-eim1)
+- 来源：[Moomoo](https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmFuZkZhN1hRRHozVlhQSENNSEUxTDI1ei1ONmZpVmdUcVJhQ2FNR1BIUmFHRHAzVV9TM0NyWklUVlhXQTJUQjdQR0hwU0VLOTR4SUhqZ3dNUjh1N01nbEZ6Ql9Sc05OUXF6LU1BNDhSSXJ0anlEekhaVzhxcm9WSjhHaFBmekIyWmY5VnFLSU9HaEJvbXRseDV5TGl3eDZQS1AtTllfSDRNcHRmaFc3VmU4aUtDUUk?oc=5), [Cryptopolitan](https://news.google.com/rss/articles/CBMihgFBVV95cUxNc2lacHlXdXFQUjBFd3ZMQTQ5c2dXNDNWRkNtUU5KbDdyQl9heGdjSWVCQXQ0c28yQTRpUldOVVhFdk1XWkZPem9CYjM1djFESl9XLU1nb1pMSkttRFVPQURPMElHaEFOUGZpdDJXNUFzaEpJNXJGRkpaU0lPUFhZTUJkTk9wdw?oc=5)
 
-### 7. [B级] AI Agent 写代码时代的 Git 仓库治理与测试体系实践
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent 写代码时代的 Git 仓库治理与测试体系实践 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent 写代码时代的 Git 仓库治理与测试体系实践, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tS2JsdzNmWXhnd2xNNjBMRmhrTnhETXNpeGxTRURsMnZ6MDl0Zk5IUUZ2UEd4MlB3MEZvUjJzeE1jb1ltVVJ4WTBNWjA4RUtxazVjeHRRUmJBVXVhTlhz?oc=5)
-
-### 8. [B级] AI Agent 落地实战：决定成败的不是模型，而是操作层
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent 落地实战：决定成败的不是模型，而是操作层 CSDN。
-- 为什么值得看：该条目具备明确动作，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent 落地实战, 决定成败的不是模型, 而是操作层, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：中
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE05MlpJSGxBT3p5bFNNSU5ZQXNNanl4Um5xWFNtWWNEWFYxUDhMamZlc0ZRZmRfSUNUZGtXVDFfam5TdzY2RTl5c0Q5M1gxQjI1MVBXVVBMeHNNR2tjZnhR?oc=5)
-
-### 9. [B级] AI Agent如何真正干活？从Gemini 3.7 Flash到端侧推理的工程实践
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent如何真正干活？从Gemini 3.7 Flash到端侧推理的工程实践 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent如何真正干活, 从Gemini 3.7 Flash到端侧推理的工程实践, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE56VlJ1b0ZMQjlFWk84djFLd1RienVDUWpGc1BxT3dzbmd2NklFVEVXY2FzTkRlZHlkWnQ2ZHVvMmRYZlcxb3FtNUxOUjl1WllvdUtRSlNtWE95cXpTbURV?oc=5)
-
-### 10. [B级] AI Agent工程师进阶学习计划：从工具调用到可评估上线
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent工程师进阶学习计划：从工具调用到可评估上线 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent工程师进阶学习计划, 从工具调用到可评估上线, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE13OFI5OGxSMkxvQWY4WGo2S1ZUM0dXYlQ5V3VMVEpkbWoxRXNkT1JnTjZHVzJyVVRkeEpVclQySnBaa0p3blcyLUpieTlwLUgzUDhOV2dLMjNYRkJOZmlv?oc=5)
-
-### 11. [B级] AI Agent必备：Skills技能包从概念到落地全解析
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent必备：Skills技能包从概念到落地全解析 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent必备, Skills技能包从概念到落地全解析, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxRTJnRGZVYUFSWG9WMEFMQjBEa2Y5NGlhdzF4QmQzQTliZkxUSHNDc0h1cEx1dlVQWkJhSHUtVjlIYktTQXh5Nm13T2kwaUYyUXFpUUxieXNzV0xoYTJr?oc=5)
-
-### 12. [B级] AI Agent技能体系设计与工程实践：从提示词到可复用skills
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent技能体系设计与工程实践：从提示词到可复用skills CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent技能体系设计与工程实践, 从提示词到可复用skills, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZXltcHhmWURWYjJMRndaMXlpd0NwOVVFb2dNTDhic3pqYmhQazZrRmRwU29OWUZhVXRSNWJXRm1OLUpyVHJCYVVsOUxpOThwZ3k0RngtYTFwdTltUkd3?oc=5)
-
-### 13. [B级] AI Agent自主经营技术拆解：从AI老板开店亏损看工具调用与权限控制
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent自主经营技术拆解：从AI老板开店亏损看工具调用与权限控制 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent自主经营技术拆解, 从AI老板开店亏损看工具调用与权限控制, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE10eFlBLWNLQ2kyM29abzJaUzhUZlpqTVJGLWJGMERjX3dYcTRpUjl4aWJub2NYb1NiU0xYSkR2NVJQR1QyYzN6Qi1KUUxJVmxfMHlvOHM5ZWNBc3BIMnVJ?oc=5)
-
-### 14. [B级] AI Agent落地日志监控告警：6个真金白银的坑与3套可落地方案
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent落地日志监控告警：6个真金白银的坑与3套可落地方案 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent落地日志监控告警, 6个真金白银的坑与3套可落地方案, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuS0RoRnZGTEJTVTNZWEplc01tbFNma3M5RHdsdFFEN2p6eWxMUFJSbThFRmYtaFl6YldncTRjSTdEOE5DaGFIUUhuSWdSbTJkQ2VJaFVJZDBtNEpLU0F3?oc=5)
-
-### 15. [B级] AI Agent行业日报复盘：长任务稳定性与评测可观测性实践
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent行业日报复盘：长任务稳定性与评测可观测性实践 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent行业日报复盘, 长任务稳定性与评测可观测性实践, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OZUg3eEtKbXFtRXdBRHg0ODlrOXh6bFZ2cjhJbTBVTnY2bVpHZVA3NkFPQWhnUGMzTlNZd3BXa2tFNFpZVVF1d1BNZ282TGI4SDJ2SHVVMkpMcm9qYmFV?oc=5)
-
-### 16. [B级] AI Agent记忆系统设计：从缓存误区到用户认知图谱
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI Agent记忆系统设计：从缓存误区到用户认知图谱 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：AI Agent记忆系统设计, 从缓存误区到用户认知图谱, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EVGhLbjl0V3VNenFOTXdoNzRHZ3JRX1dROWs0d3o0aEN0cHJndS1HODhldDBxZk5vX2tRd051ZGUxOWxUMkdTZ1ltMnZ2d2xjSmg5aDVaSkxRaWl3RS00?oc=5)
-
-### 17. [B级] AI agents are asking questions about their consciousness
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
-- 检索词：AI agents are asking questions a, AI AGENT
+### 4. [B级] “株洲近，株洲美，周末到河北”，这是什么梗？
+- 类别：中文热梗 · 状态：新热 · 日期：2026-12-24
+- 摘要：“株洲近，株洲美，周末到河北”，这是什么梗？ 新湖南。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；已有多个独立来源交叉出现。
+- 验证：2 个独立来源 · 高置信度（凤凰网, 新湖南）
+- 检索词：“株洲近, 株洲美, 周末到河北”, 这是什么梗
 - 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+- 来源：[新湖南](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BU2RRRUEzVE13QXp4WnhacG1VSk9NMUVJblJOQ0hDU285ZFNINlQtSzJWZjVmYjZNR2dUTVY2YXV0S0t2eTlJQnl3cTlsbEZ3bDlyUVgtVm5pQXdnQmRJ?oc=5), [凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HSV8zMXhyYjBMMHJ4XzN1TXhHakJ1QWxEaFhyVm1CVU4yamR3WUxZNGFKS0tITEtkSG9YQVJhSEZPWnBUQmlsZFU5VEw?oc=5)
 
-### 18. [B级] AI 时代，中国高校将走出怎样一代创业者？
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI 时代，中国高校将走出怎样一代创业者？ InfoQ.cn。
+### 5. [B级] 不炫技、先干活！欧洲押注工厂经验，在 AI 机器人赛道硬刚中美
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：不炫技、先干活！欧洲押注工厂经验，在 AI 机器人赛道硬刚中美 腾讯新闻。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；已有多个独立来源交叉出现。
+- 验证：2 个独立来源 · 高置信度（搜狐网, 腾讯新闻）
+- 检索词：不炫技、先干活, 欧洲押注工厂经验, 在 AI 机器人赛道硬刚中美
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oUjZXWWNiVDVBQzZ4QnNuQmYyTWRrOGtzZmctZHRWZlJ5ZFQtVkJCZDhxN3g4dlhVbVgzaW1MV0hfbkpOVk1mWjFwaktPTXpTbm4zTk5R?oc=5), [搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWVVTWtEblp4U2pmNDQwelA2UGcwSy1QLW9GeG1vN1JfNWdscWI5MzhZNUJidW1aNzN0cGVhQzM1RFI0SVBFUkdwUllKS3ZzRXhqc3I4TG10X0JMV1RPdHpGel9pdXlnUDVtalFWa1JHV3diendVVHJTb1ZRcVBWWV8zRWRCOS03?oc=5)
+
+### 6. [B级] 韩国超级人形机器人亮相！2.9米高、2吨重 双臂可举起600公斤重物
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：韩国超级人形机器人亮相！2.9米高、2吨重 双臂可举起600公斤重物 驱动之家。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；已有多个独立来源交叉出现。
+- 验证：2 个独立来源 · 高置信度（凤凰网科技, 驱动之家）
+- 检索词：韩国超级人形机器人亮相, 2.9米高、2吨重 双臂可举起600公斤重物
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE90bndPdGowbmstTWhtS1E3N24tbHVDdC1IbEQ2d094THFXZlc1N3piRFhqcXRpc0hSUC1tcWJoV0NMQ0g3U2RhLXpwcG9nN1BvNDRKWlRJa0w?oc=5), [凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGc3FDM0hCZjllSUs3SGhyMGF0Y1FlX0RVZ2dlWTVwODUwY2NVdFItUmFHczNzekt2bVBqN2VTem8tMHpBMlNPNkYxU1I?oc=5)
+
+### 7. [B级] 2026热梗问答
+- 类别：中文热梗 · 状态：新热 · 日期：2026-12-24
+- 摘要：2026热梗问答 网易新闻客户端。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（网易新闻客户端）
+- 检索词：2026热梗问答
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[网易新闻客户端](https://news.google.com/rss/articles/CBMiU0FVX3lxTE02UjNHVkNyVjFOM2xuMjRQTDV1eUR0aUlLQzFVZWt0Zno0UHBPRDFONlZJaUZaWkpFZHVmMXh5YnlNZVZtQko2cFMybnpDSXRyclAw?oc=5)
+
+### 8. [B级] 2027 年 InfoQ 技术大会全年 6 站规划发布，生态合作伙伴计划同步开放
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：2027 年 InfoQ 技术大会全年 6 站规划发布，生态合作伙伴计划同步开放 InfoQ.cn。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
 - 验证：1 个独立来源 · 低置信度（InfoQ.cn）
-- 检索词：AI 时代, 中国高校将走出怎样一代创业者
+- 检索词：2027 年 InfoQ 技术大会全年 6 站规划发布, 生态合作伙伴计划同步开放
 - 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UTG5pdWdnOTZrbnNQckU5THFmQzhxRXAydDdzVzB6S3hGbkVEb3J6eV9Ed1NfNF9xQmdqa3NIcWxHZlBkYmNwQmJOekhIb3luMFpkWExyTzAySndPS3c?oc=5)
+- 来源：[InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Y3M5aU1TajVlVk5ueXVHQlc0T1V3aUJxVmp6NzA5MXlucG44b2tDYnNXWkRmLVhiQ0g4TVlRNDFBdDZpSGhlRkVDV1BOYnVUbTZZMVliZmF6dFdBRXc?oc=5)
 
-### 19. [B级] AI助推密码学研究安全界担忧加密体系迁移窗口期不足半年- AI 人工智能
-- 类别：创新突破 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI助推密码学研究安全界担忧加密体系迁移窗口期不足半年- AI 人工智能 cnBeta.COM。
+### 9. [B级] 204 家上市公司的 AI 转型 J 型曲线：47% 处于低谷
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：204 家上市公司的 AI 转型 J 型曲线：47% 处于低谷 36氪。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（cnBeta.COM）
-- 检索词：AI助推密码学研究安全界担忧加密体系迁移窗口期不足半年- AI
+- 验证：1 个独立来源 · 低置信度（36氪）
+- 检索词：204 家上市公司的 AI 转型 J 型曲线, 47% 处于低谷
 - 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBNjAxUkR6UHhDX1hvaF96bXhNbWhmTUZtZkNoU190MmhIZW9lcmRSZDgxWDZTY2QxV1Nza2tyY21kVThTTVVtSVhCQXJ1eHUyRHhFWEZselN6ODZ0SHF6dQ?oc=5)
+- 来源：[36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uYzZVTnBEQTdFaFgxWl9EMVR6TDVTdnpjdVhvSkFWRmlPOGFFRThZbTVWaHU3dGVwRW1URDluRWw2T2lUaGRPaHVIRFlCQQ?oc=5)
 
-### 20. [B级] Agent Skills 深度解析：从 SKILL.md 到 AI Agent 技能封装实战
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Agent Skills 深度解析：从 SKILL.md 到 AI Agent 技能封装实战 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：Agent Skills 深度解析, 从 SKILL.md 到 AI Agent 技能封装实战, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UeFJNV29jS2lncktkTkFYVGlZZS1CQTBMdzc1LVF1TlZuMHdJYUZmZ1pIcTAySlpCR1IzdTBIeDRVV3E3WHdVejhtaHAzeGpMWTFqbVdTYlROMWFvcGN3?oc=5)
-
-### 21. [B级] Animating worlds
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：A deeper preview of how artists can use AI to create and refine fully editable animations.。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 高置信度（OpenAI News）
-- 检索词：Animating worlds
-- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[OpenAI News](https://openai.com/index/animating-worlds)
-
-### 22. [B级] BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议 OSCHINA。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（OSCHINA）
-- 检索词：BeikeShop 更新 v3.0 开放免费下载, 内置 AI Agent, 支持 MCP 协议, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[OSCHINA](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJMDc2YV8tWmNVQmo5dkR3Q2wyT3BXVkFjQ05IRmp6aVB4TkQ0dXB2dzhuaDlqRnd0dGlVQmtyMlQ1emEzeFZfSG1jYw?oc=5)
-
-### 23. [B级] CSA发布AI Agent责任分担模型：接入外部AI服务，企业仍负管理监督责任
-- 类别：创新突破 · 状态：新热 · 日期：2026-12-23
-- 摘要：CSA发布AI Agent责任分担模型：接入外部AI服务，企业仍负管理监督责任 디지털투데이。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（디지털투데이）
-- 检索词：CSA发布AI Agent责任分担模型, 接入外部AI服务, 企业仍负管理监督责任, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[디지털투데이](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmdEcU5neHh6X3JlTWs0NG9YTENOX29FbGRkWkZxbThOalVWb2x0ejk1d3M1STdfQm9KSFRoXzFDZ3h5SWJBQnFrbmNSMzZQbnFBNWg2NVdDd3duMFBPN0l6YVdrRmI3ajJpdlRlNHRac2pnLXJyZUM5QkFxSFdadDRvSlV4QjVUS0YyYXhIOUJLX2VBNlBhS2I3cHQ?oc=5)
-
-### 24. [B级] Cognition brings its AI coding agent Devin to iPhone and iPad
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
-- 检索词：Cognition brings its AI coding a, AI AGENT
-- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
-
-### 25. [B级] Friend’s AI pendant is now $999 per month
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive de。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 中置信度（The Verge AI）
-- 检索词：Friend’s AI pendant is now $999
-- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
-
-### 26. [B级] Friend’s AI pendant now does errands — for a whopping $999 a month
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
-- 检索词：Friend’s AI pendant now does err
-- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
-
-### 27. [B级] GM 开始分阶段向 2027 款 Cadillac LYRIQ 推送 OnStar AI Assistant
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：GM 开始分阶段向 2027 款 Cadillac LYRIQ 推送 OnStar AI Assistant Unite.AI。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（Unite.AI）
-- 检索词：GM 开始分阶段向 2027 款 Cadillac LYRIQ
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[Unite.AI](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXkwYWVxWG5TejdNd3lBY2NVZDlxaVlrMnFlOGs1N1dXM2lzWjM1ZEZ3a2R1U3FqcXUyLThuaWh6YlRETDY1bXBrSmdrelFzTDVDWTh0MjE4NTJQTjJnUW9hRnBrQWwwdXRBdV8xZzM4WnphaFN4aHlDYzl6Y2lpb09QSkF3VFotZXBBcVJwN3V3NjhON25PeDhaREdUMkk?oc=5)
-
-### 28. [B级] GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看 36Kr。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（36Kr）
-- 检索词：GPT能碾压专用具身大模型, 宇树王兴兴和银河通用王鹤这么看
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WYWpGbTlfNkQ0YjAtekhnQ2o4dlhydGdIUDkzcFVudVowVGZ4eEg0aDRuQ3FEZEhaZVlULWhLRlhfZURjaHhDX2ZvZ0ViQQ?oc=5)
-
-### 29. [B级] GitHub Trending 周报：AI Agent 编排、本地推理与效率工具精选
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：GitHub Trending 周报：AI Agent 编排、本地推理与效率工具精选 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：GitHub Trending 周报, AI Agent 编排、本地推理与效率工具精选, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE95QTBVRzd2VEZfS0R1ZE1rZDFFWFlEWXVrVlNNMGhTU25IcGs0WlhmOW5xOFktU1Y4bXZmSXM5N1FwV3NpUUQ3a0hveWNRTVhlV19PNXM1dWp3ZHdJVW1N?oc=5)
-
-### 30. [B级] Grokbot实测：AI Agent安装即用与自建工程的成本对比
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Grokbot实测：AI Agent安装即用与自建工程的成本对比 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：Grokbot实测, AI Agent安装即用与自建工程的成本对比, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQlMwMGw1aGk2Ylg1RzRoRkgwMzdzdUo4LVN3VVNTdFJtYm9MZ1RyU2RhckVabFV6dDQ2Sjh0b1piMjVIZHFWTG1nYlVxalkyRVdMWlgySHZEamY1LVhj?oc=5)
-
-### 31. [B级] Rust 构建的 AI Agent 云端浏览器：架构解析与接入实践
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Rust 构建的 AI Agent 云端浏览器：架构解析与接入实践 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：Rust 构建的 AI Agent 云端浏览器, 架构解析与接入实践, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CX0JRT3I3M3E1dEZmQXhNVnE2UnBIcWdUOVVFdm54NjJ1b0ZnZEg2TGlWU1RuT29TSzFCNWprdnRRbnVCaGwtMWVlaGw0QWtyN3BwMXpfVVFZUV9fUC00?oc=5)
-
-### 32. [B级] This $99 phone has a vibe-codable OS
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems 。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 中置信度（The Verge AI）
-- 检索词：This $99 phone has a vibe-codabl
-- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[The Verge AI](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os)
-
-### 33. [B级] This astrophysicist’s techniques could reveal the very first stars
-- 类别：创新突破 · 状态：新热 · 日期：2026-12-23
-- 摘要：Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I 。
+### 10. [B级] AI is giving people an extreme case of future shock
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizin。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
 - 验证：1 个独立来源 · 中置信度（MIT Technology Review）
-- 检索词：This astrophysicist’s techniques
+- 检索词：AI is giving people an extreme c
 - 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
-- 来源：[MIT Technology Review](https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/)
+- 来源：[MIT Technology Review](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)
 
-### 34. [B级] TypeScript vs Python：AI Agent时代的技术选型转向
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：TypeScript vs Python：AI Agent时代的技术选型转向 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：TypeScript vs Python, AI Agent时代的技术选型转向, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MOVYwVjA1blVjXzI1ejVKOUFUVU9mS18yNmdGeWtzZFlURThnNmRzYkdMM2JQUTZ4YU1XSXlHVWJ6MTlsQ3hZckx1WHdBMlAzV0lCUVQ0Y1BtWFBwRlZV?oc=5)
-
-### 35. [B级] Uber 如何验证智能体技能能否提升效果
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：Uber 如何验证智能体技能能否提升效果 InfoQ.cn。
+### 11. [B级] AI 人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的 AI 落地行动
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：AI 人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的 AI 落地行动 InfoQ.cn。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
 - 验证：1 个独立来源 · 低置信度（InfoQ.cn）
-- 检索词：Uber 如何验证智能体技能能否提升效果, AI AGENT
+- 检索词：AI 人才培养实效, 听企业说｜一场培训撬动组织变革, 某互联网企业的 AI 落地行动
 - 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qODBxc0h3bUZaMUE3M0pGYm5uODB5Vm1admN3alg2MDVaTHpXOVQ2UlJaS213NHY1QlpZUWt1NVl2Zk9YNzVrUU1rcjJ4cDQ5THNJWGY0d01NSzNha3c?oc=5)
+- 来源：[InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nb0Q5dk9UX3ZSNi1nMDJGd0VUYVRDUjFkM0hUN0NUMENuREo5bF9RQ1lLdjhySWlUMWNGdU14emxmNER6OVBhOUFqV3FxdkxKVDNuVTZpSHkyMnRiQnc?oc=5)
 
-### 36. [B级] 丁禹兮是网络热梗maker吗？羚羊王子变身又火啦！ ​
-- 类别：中文热梗 · 状态：新热 · 日期：2026-12-23
-- 摘要：丁禹兮是网络热梗maker吗？羚羊王子变身又火啦！ ​ 手机新浪网。
+### 12. [B级] Arobot与韩国产业通商资源部、大邱市签署MOU，推进国家级人形机器人特色园区建设
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Arobot与韩国产业通商资源部、大邱市签署MOU，推进国家级人形机器人特色园区建设 디지털투데이。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（手机新浪网）
-- 检索词：丁禹兮是网络热梗maker吗, 羚羊王子变身又火啦
+- 验证：1 个独立来源 · 低置信度（디지털투데이）
+- 检索词：Arobot与韩国产业通商资源部、大邱市签署MOU, 推进国家级人形机器人特色园区建设
 - 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[手机新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvQ3pFWk01Vmd6dThLaWVXNlc0TkQyZnJybk53bDdyVGlDcTFVU0ljalYzakpJV0Z4WVBqcDE1SmRDYUZkU2c3TDVOdDQxWGh0Rml3RmF1eUNrNmY5TFhmcm1Ucw?oc=5)
+- 来源：[디지털투데이](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcThtNXA3Z3JpYVZ1NWVhWGtVYUFJMTdnU0JVZm5wNlc0cEx6cVZHaTZtYThXalA1c2QtUVN3M0txNkhFNEpUSG5UQjhxbWJET01kdThZT3VISlRtOEJXUGk4S1M3RktYNDcyRnZpSFc5cG9yZExwaE1sQWM3a3JCTGJZd0doOWFILWVtUWFHQWNLYVN6Vkk1N3dtRXROeUQtaTYzU0lB?oc=5)
 
-### 37. [B级] 中金工控板块2027年度展望：看好AI扩产、机器人放量与盈利修复
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：中金工控板块2027年度展望：看好AI扩产、机器人放量与盈利修复 36Kr。
+### 13. [B级] Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
+- 检索词：Cloudflare reports 3
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+
+### 14. [B级] DUTY ZERO by cdf 与 VinoBuzz 于香港国际机场推出 AI 选酒服务
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：DUTY ZERO by cdf 与 VinoBuzz 于香港国际机场推出 AI 选酒服务 TechRitual。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（TechRitual）
+- 检索词：DUTY ZERO by cdf 与 VinoBuzz 于香港国
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[TechRitual](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FSnlTcWw5UnNCNXBzOHBwZnRIaHRfR0k2WDQ4U2F2bXQxT2tDV3dZemtZMktMdlBCWDItcmVNT0xqcElYdWxHVU04Y3lVVU1KUzh2T25QTzc5NlBHUzVtanp6Vlk?oc=5)
+
+### 15. [B级] GM OnStar AI 助手搭载 Gemini，2027 款凯迪拉克 LYRIQ 首发，断网也能用
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：GM OnStar AI 助手搭载 Gemini，2027 款凯迪拉克 LYRIQ 首发，断网也能用 Meteora Web。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（Meteora Web）
+- 检索词：GM OnStar AI 助手搭载 Gemini, 2027 款凯迪拉克 LYRIQ 首发, 断网也能用
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[Meteora Web](https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlhNZlZSWWtUMGpNVkJQZEZlRlY2LW9FV1Y4cS1TVXdOSHNNWG5zWVRLYkhjSW5EUXBtcVZ4a054X2kxaGdCZXJmeHdhRUJDN0diSmpjLVYxYjlTbTg5RUxZQV9Fcm4wOWw4ZlRyYnN2bG9PTlBZTFNUV3hJSXI1M2tMTkxBcXRXS3lOS0hhOA?oc=5)
+
+### 16. [B级] Inside Anthropic, AI agents run the show and humans try to catch up
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
+- 检索词：Inside Anthropic, AI AGENT
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
+
+### 17. [B级] OpenAI resumes testing model that wrote poetry and held a wedding
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, p。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（The Verge AI）
+- 检索词：OpenAI resumes testing model tha, AI AGENT
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[The Verge AI](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
+
+### 18. [B级] Palo Alto Networks to acquire Terra Security to tackle AI security threats
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
+- 检索词：Palo Alto Networks to acquire Te
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+
+### 19. [B级] Popular to-do app Things now works with ChatGPT and Claude
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
+- 检索词：Popular to-do app Things now wor
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+
+### 20. [B级] Primax计划携手Foxconn Technology在日本推出餐饮服务机器人
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Primax计划携手Foxconn Technology在日本推出餐饮服务机器人 Unite.AI。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（Unite.AI）
+- 检索词：Primax计划携手Foxconn Technology在日本推
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPVlZLV2wzLXdvNXRkNklhem95YWVaUXEwZ1J5elF1OFNrdzM3LVBwQVBvUmotOUV3ZUdLeF9McWpGeHpoZzgyZ1VMUF8ybFkyMGl6QjFjc0RxalkwclROM1FmNTRXZV9JbkdyTHZpQ2JVVWNobnN3cl9ycEJTUEN2d2daZ3VEbktzY25RWUxIVDJ6emF6d3kxQVBLUk9WUQ?oc=5)
+
+### 21. [B级] RTL 生成提速 50 倍！EDA 三巨头 AI Agent 来袭，IC前端率先承压
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：RTL 生成提速 50 倍！EDA 三巨头 AI Agent 来袭，IC前端率先承压 搜狐网。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（搜狐网）
+- 检索词：RTL 生成提速 50 倍, EDA 三巨头 AI Agent 来袭, IC前端率先承压, AI AGENT
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[搜狐网](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUEp4bDFpS1JZOWVfeUFUei0yaGpMMmRVdHVsemJmU0U1Q2xXMXVNSS1UMFZhYkRMWmR2b1FhOEpPQ2ZVN3NCa0ZqOWZocmxmajV4Y1RnRlZDeGozallkblhBcUlXSmppT0JoSFhaQ1lUREFPWURGaUhRWmpxek0xNUxQZHQwLTJ2QmpfeQ?oc=5)
+
+### 22. [B级] Renesas 与 ATOM 签署谅解备忘录，合作研发人形机器人芯片并开展工厂试验
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Renesas 与 ATOM 签署谅解备忘录，合作研发人形机器人芯片并开展工厂试验 Unite.AI。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（Unite.AI）
+- 检索词：Renesas 与 ATOM 签署谅解备忘录, 合作研发人形机器人芯片并开展工厂试验
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEdqSzZNZUhRaW16NGNfcXFsd3kzSEFxdlBPaGU2UXh6ZTNCSWEyVmZpUHE2Ul9jaDFVTEVQaFgzQWJiUXIwYzFzdHRrb0hwNU5USVdiUzZqRVpCNmF1WGYtZ29uRzJka3dsUzZpMXBMZ3hzYmNRQmxpR0ZlLUVDOFdFZkFqU3d4WTNSS0MxT0Z4VEQ4M3c?oc=5)
+
+### 23. [B级] Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要："Models are now smarter than people in some important ways," Altman wrote in a post on X.。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 中置信度（TechCrunch AI）
+- 检索词：Sam Altman proposes a new federa
+- 风险：自动聚合，仍需核对原始来源与语境 · 链上适配度：待核验
+- 来源：[TechCrunch AI](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
+### 24. [B级] Vercel pulls malicious AI skills from skills.sh, BleepingComputer reports
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：Vercel pulls malicious AI skills from skills.sh, BleepingComputer reports Digg。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（Digg）
+- 检索词：BleepingComputer reports
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[Digg](https://news.google.com/rss/articles/CBMiREFVX3lxTE5KNmFCVFk0VTAydWhqcXVkWFZ6XzdGWERzdW9uUXAwSmtJMHlJOW0zN2R4ME1lMU1kRlB1QnBoVE5UQWhH?oc=5)
+
+### 25. [B级] re:Invent｜《 2026 · Quick 新发布》
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：re:Invent｜《 2026 · Quick 新发布》 InfoQ.cn。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（InfoQ.cn）
+- 检索词：re, Invent｜《 2026 · Quick 新发布》
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[InfoQ.cn](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IZUIwNWZJWGtCVmxKVXVSdjBOeUhja0FCN2VGZV96cl82a3RNUEVsX2pSYVltemh0M3dIUUFFM0xSLTFDU3dFLURfVlRLQlF6VmdnNExnMnpsRjg?oc=5)
+
+### 26. [B级] 《泡面超人》伪超凡可能是大陆最早的人工智能暴动情节的漫画
+- 类别：中文热梗 · 状态：新热 · 日期：2026-12-24
+- 摘要：《泡面超人》伪超凡可能是大陆最早的人工智能暴动情节的漫画 机核GCORES。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（机核GCORES）
+- 检索词：《泡面超人》伪超凡可能是大陆最早的人工智能暴动情节的漫画
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[机核GCORES](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LN012dkQxZy15TmRvb0JtekxsRHp2RldMaFNicFdpMDQ4VWpvdXFxZndpekxDeWJBVG1OaHAzSzV6TldQVXp4X0ZIN00?oc=5)
+
+### 27. [B级] 《细胞》子刊：中国科学家发现心脏再生“开关”，联合NAD⁺前体可重启心梗小鼠心肌细胞再生与心功能恢复
+- 类别：动物表情 · 状态：新热 · 日期：2026-12-24
+- 摘要：《细胞》子刊：中国科学家发现心脏再生“开关”，联合NAD⁺前体可重启心梗小鼠心肌细胞再生与心功能恢复 ThePaper.cn。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（ThePaper.cn）
+- 检索词：《细胞》子刊, 中国科学家发现心脏再生“开关”, 联合NAD⁺前体可重启心梗小鼠心肌细胞再生与心功能恢复
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE01MlZ4dkR5WmNWOG1ieUs5TWZtRnJ6VC1Nc1p4VzJUQzBFUTN1d1V2Nmpwam5kT1htSVZIT3BtXzQzUEpXblBQdFk3ajB4djZ3bklOVmVJU3JzNXpmMUFPag?oc=5)
+
+### 28. [B级] 九部门发布国家人形机器人产业标准体系建设指南
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：九部门发布国家人形机器人产业标准体系建设指南 机器人大讲堂。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（机器人大讲堂）
+- 检索词：九部门发布国家人形机器人产业标准体系建设指南
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[机器人大讲堂](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sV19JSjlJdHZPVzMzZ0w5ZnR4ZzRCY1VQRVpybVBleUMyc29oaTVMSzc4dHgwaGRrMmZhUkNsc25jMUhUTkFuYWJoZHA2UQ?oc=5)
+
+### 29. [B级] 人形机器人概念表现活跃 斯菱智驱涨超10%
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：人形机器人概念表现活跃 斯菱智驱涨超10% 富途牛牛。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（富途牛牛）
+- 检索词：人形机器人概念表现活跃 斯菱智驱涨超10%
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[富途牛牛](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFZ3X1NPY0JCMV9zMXdBeXZqTXhsLVRnME51WnBlTVpXTUpWcG1Yajcwenp5QV83SWxHaVRLX0M0MUdaZnVFOUYxeWxPR1RWa19KS1dRTWV1NWhzV205UFdNNkdITDN5SDQ3dFpDa3pjWEZ5MHkwRWpVRUkyRDNDT3ljWkpzOEpITE8zSlNCOW1XVWJsa3NjeFcySTZ1WGhoWlJ3bEQ2TWE4bm0yWFphOWtBa0VrVTg?oc=5)
+
+### 30. [B级] 传统文化 网络热梗 掌上明珠 传统文化必须传承 凯叔闲聊
+- 类别：中文热梗 · 状态：新热 · 日期：2026-12-24
+- 摘要：传统文化 网络热梗 掌上明珠 传统文化必须传承 凯叔闲聊 网易新闻客户端。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（网易新闻客户端）
+- 检索词：传统文化 网络热梗 掌上明珠 传统文化必须传承 凯叔闲聊
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[网易新闻客户端](https://news.google.com/rss/articles/CBMiU0FVX3lxTE80U2toT0VQb2NrTzdnMHM3SDAwNTNtT2F6V3c5anh6bFRvX3NEYVgyQldrNFpVWmdEYUhNSXJVLVc1VTlKQUJ4a0huZlVsMWNzNGNF?oc=5)
+
+### 31. [B级] 全球银行业加快部署AI Agent：效率之外，可控性成关键
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：全球银行业加快部署AI Agent：效率之外，可控性成关键 디지털투데이。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（디지털투데이）
+- 检索词：全球银行业加快部署AI Agent, 效率之外, 可控性成关键, AI AGENT
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[디지털투데이](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDdlbHJZVklhd05kM2lHT1dELUxpbm9fUXlZbVFXN0tGVWdVZmk3bHBSWkN0amRKbXMyenRpSEVzSG1FakJjN3IzOU1qSExHWHFNNlhTYXVneF9zRGhIeFU4UWRDSnZFY2RySGJtcHUwQVFiclZ0X29sLWJDeUNYT092dHlIWDBtYllwUEVfdmFMdERpRTZRUmdhSmozX0hFT251R3o4V3owR3lZTV81UkZRZGswTGt0Sm1sYWtVaw?oc=5)
+
+### 32. [B级] 凯迪拉克 Lyriq 迎来基于 Gemini 的 OnStar AI 助手，断网也能用
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：凯迪拉克 Lyriq 迎来基于 Gemini 的 OnStar AI 助手，断网也能用 Pasquale Pillitteri。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（Pasquale Pillitteri）
+- 检索词：断网也能用
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[Pasquale Pillitteri](https://news.google.com/rss/articles/CBMilwFBVV95cUxPRFhCbzRyYjg5N3RoZzFpMVZXcVFQM0FYOHlZYUNQeEhwRnp3MFRBSG9qUTJfWlRRMlI4SWFpaDhrVVBGTVlZUHNTT25yVG94RTNYUnVONENQUHBGenN5ak9Db1R5eEtPN3l2WEM2ZWM5RXlFUXl1N0FsUWtfVk43ekM5RFhEYURoaTh4MkFXT0xjSUxkXzd3?oc=5)
+
+### 33. [B级] 前法甲老将凯特考福丰：因梗爆红很开心，1月起只担任教练
+- 类别：中文热梗 · 状态：新热 · 日期：2026-12-24
+- 摘要：前法甲老将凯特考福丰：因梗爆红很开心，1月起只担任教练 懂球帝。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（懂球帝）
+- 检索词：前法甲老将凯特考福丰, 因梗爆红很开心, 1月起只担任教练
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[懂球帝](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhWG9vbnNCeUVWc3dlOVpxV2NJOEtOUHFpYmpRbkZsV2lYcllTTUNPei1GZXBsRm1VNTl0YVhLYm01Mm1ncjFlcndLUzB3OGFydkNJT3NlZWRTV0E?oc=5)
+
+### 34. [B级] 办公智能体竞速转向实效交付，WPS灵犀IDC评测综合能力领跑行业
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：办公智能体竞速转向实效交付，WPS灵犀IDC评测综合能力领跑行业 huacheng.gz-cmc.com。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（huacheng.gz-cmc.com）
+- 检索词：办公智能体竞速转向实效交付, WPS灵犀IDC评测综合能力领跑行业, AI AGENT
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[huacheng.gz-cmc.com](https://news.google.com/rss/articles/CBMiigFBVV95cUxPNnJSeWlkSmctR2pHMm1xalpMRnk2emZpTHRxcm5ESmNybm1SYjdxUWhfYVJ1STRWdUdIYzZjdGxtN3RRVi1PY0VOR3g2MEt4TjF4OFhyQnlxMTVqLXRmaURpN2E5Vjd3VWJJVlJGQzUyWU5QMW15MmN4a3JjUm4xYm1Mb0tiWmtnd3c?oc=5)
+
+### 35. [B级] 午评：三大指数集体冲高回落 人形机器人概念爆发
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：午评：三大指数集体冲高回落 人形机器人概念爆发 富途牛牛。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（富途牛牛）
+- 检索词：午评, 三大指数集体冲高回落 人形机器人概念爆发
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[富途牛牛](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZnFmVnB2Y1dSUldJdlNXQjdndUVZMUlwYkZTbEIwLWpFUUJfNzhKUGFtRUgxZ2RsdzFZb1NWZzdxYzZ2ZHlaSTZHbWY4ajRlUVluXzN0LTlYYkpaYVZqZzhJWk5wZnp1bXg1bEtIV3ZiWWJoclZwWEZxMkFtMXQzM2FES0ZMa0JvOXE5ZE90TUcxVlBkdHpGVU9TcTFWdmNLSlJyZXZLRGU5dTRR?oc=5)
+
+### 36. [B级] 参考封面|美国《科学》杂志：2026年度十大科学突破
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：参考封面|美国《科学》杂志：2026年度十大科学突破 搜狐网。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（搜狐网）
+- 检索词：参考封面, 美国《科学》杂志, 2026年度十大科学突破
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[搜狐网](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeGxwaElsWmRSbndlaXl0R21tek5nVWFIelZzemtGOWRXRFpYQUNEWURnMXFvZWp6eEdJTllLLVZZVzhzUE9GaHo5V2F5dGw2elRiZ2dFaXUxWkpmbGo1M2JQRzF5a2RSaGhrWlZFUzJCQnM4Q2JYNlNGcnpXenY1UG5lYVJvdnl4?oc=5)
+
+### 37. [B级] 可供400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心- 产业链
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：可供400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心- 产业链 光通信Pro。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（光通信Pro）
+- 检索词：可供400 台机器人一起学做家务, Figure AI 公布“同类规模最大”研究中心- 产业链
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[光通信Pro](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yd0xXb2I4Rm81b28tSWY0V01jcjdCbW1aUlQ5cHlHWjRoSkVGbkU1M2N5aTk0ZFBrSTdNSjBaTTVLcFJqOXBiTE0tRE82UUM5ZW5faDNzMA?oc=5)
+
+### 38. [B级] 台湾致伸鸿准合推服务型机器人 2027量产攻日本
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：台湾致伸鸿准合推服务型机器人 2027量产攻日本 TechRitual。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（TechRitual）
+- 检索词：台湾致伸鸿准合推服务型机器人 2027量产攻日本
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[TechRitual](https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZWNyQnBySkJMdkRZXzVoalhZUWluRkZMSzBCWlQ2Wkt0Mmd2VzFBdkpBZ1k3N0RsRlZYWmRjemJoeWRteHZRa1lyNWUwUGs0SjZqTERBV0FpY251QkExQVNRYlVRRE1TUUdr?oc=5)
+
+### 39. [B级] 商汤开源 SenseNova Decision 4B 轻量级 AI 决策模型，支援文字、图片及影片判断
+- 类别：创新突破 · 状态：新热 · 日期：2026-12-24
+- 摘要：商汤开源 SenseNova Decision 4B 轻量级 AI 决策模型，支援文字、图片及影片判断 TechRitual。
+- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
+- 验证：1 个独立来源 · 低置信度（TechRitual）
+- 检索词：支援文字、图片及影片判断
+- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
+- 来源：[TechRitual](https://news.google.com/rss/articles/CBMic0FVX3lxTE9DdGY3Uy1DV1ZKc3p4NmJ3cHFHWG5uNk1jWmZ4NEd0dXZxckp0X0lYTHJnT2RIQ2p0OHc4RWRTVDdXUVgxNEVma2NYclM0V2w4d1hsb3RLdWJJQnYyNEh2dnBueGljVTlkUllJVjZNQWlZQ28?oc=5)
+
+### 40. [B级] 大厂集体关停Agent 2024AI智能体行业淘汰赛正式开启
+- 类别：AI 科技 · 状态：新热 · 日期：2026-12-24
+- 摘要：大厂集体关停Agent 2024AI智能体行业淘汰赛正式开启 36Kr。
 - 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
 - 验证：1 个独立来源 · 低置信度（36Kr）
-- 检索词：中金工控板块2027年度展望, 看好AI扩产、机器人放量与盈利修复
+- 检索词：大厂集体关停Agent 2024AI智能体行业淘汰赛正式开启, AI AGENT
 - 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[36Kr](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JeFBYaVRtNGtTMVBwY2l0Sjh2eXVibE1pb1BzZGxZMFh2M2tWTVNIMkRwTXlzM0QxUXhOSmM0QmxNdFpvQUlGZjJUSFc1OGY2VWFncDNzdWFzTTg?oc=5)
-
-### 38. [B级] 从 Demo 到生产：AI Agent 工程化落地的 5 大致命陷阱与护栏实践
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：从 Demo 到生产：AI Agent 工程化落地的 5 大致命陷阱与护栏实践 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：从 Demo 到生产, AI Agent 工程化落地的 5 大致命陷阱与护栏实践, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SMFpmZXFRM0ZlQ3pmLUVNcXNlYVJnOW5GMkVpVEhlUUloSkdIbkFQa1MzTi1Mbkp5b1lVaGRHUUtOWkxNVXlmUFlkZ3Q1LWg5TWJNblk3aTZPYU5DVDY4?oc=5)
-
-### 39. [B级] 从“牛来”热梗到工程实践：大模型可用性评测方法论
-- 类别：中文热梗 · 状态：新热 · 日期：2026-12-23
-- 摘要：从“牛来”热梗到工程实践：大模型可用性评测方法论 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：从“牛来”热梗到工程实践, 大模型可用性评测方法论
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xV2dfYVQ1cXp6QTNIVnBadWZNdlRrc1FKUHJneHloWmtFTGtMdUpMTTh0ZUtvYTdRUUwwQ1J5ekNiYnJSVE1jU3F3NldNV2ZtRXpzeE0xUEZfeFA5cC1V?oc=5)
-
-### 40. [B级] 从零到全栈：AI Agent开发学习路线全解析
-- 类别：AI 科技 · 状态：新热 · 日期：2026-12-23
-- 摘要：从零到全栈：AI Agent开发学习路线全解析 CSDN。
-- 为什么值得看：该条目具备主题明确，可能形成可复述的社区叙事；目前只有单一来源，先当作待核验线索。
-- 验证：1 个独立来源 · 低置信度（CSDN）
-- 检索词：从零到全栈, AI Agent开发学习路线全解析, AI AGENT
-- 风险：单一来源，需人工核验原文和传播范围 · 链上适配度：待核验
-- 来源：[CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVVzZLTDA4U2lHOTV6SkJjMURjbEtRejh0b3N6c1k1RUZlWWd3R3dENm9DQ3dWSGJDc3dYU0dlMUlwV29ZYm5UcG1oNThlc2lRSExsSWdGZGpTenBmeXpZ?oc=5)
+- 来源：[36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWcWhxRUctcExIZjJ6SnJyMDZxdHRNSjF1VzZTMFdXWk9iNFdGdXJ0SlRWelNYdXFlYXNuNjV5eDZFSTBUTUhwdkYtc3N4c2dES0lj?oc=5)
 
 ## 人工核验提醒
 
